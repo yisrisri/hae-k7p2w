@@ -1,0 +1,1298 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>이슬샘 문제 해설집 (K반 공수1 정규수업)</title>
+<meta name="claude:search" content="문제 번호를 누르면 미리 만들어 둔 수학 풀이를 보여주는 해설 페이지. 여러 가지 방정식 단원이며 힌트 보기와 그래프가 있다.">
+<meta property="og:type" content="website"><meta property="og:title" content="여러 가지 방정식 (K반 공수1 정규수업)"><meta property="og:description" content="이슬샘 수업 친구들의 과제를 돕는 해설집이에요. 충분히 고민한 뒤 막힐 때만 열어 보세요!">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{--bg:#f4f7f6;--card:#fff;--ink:#17211f;--sub:#5b6b68;--main:#0f6e64;--line:#cfdedb}
+@media (prefers-color-scheme:dark){:root{--bg:#101716;--card:#19221f;--ink:#e8f0ee;--sub:#a3b5b1;--main:#3fb5a6;--line:#2e3f3b}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,sans-serif;word-break:keep-all}
+main{max-width:640px;margin:0 auto;padding:14px}
+header{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b5a52,#1a9b8c);color:#fff;border-radius:18px;padding:18px 108px 16px 18px;min-height:128px;margin:2px 0 10px;box-shadow:0 4px 14px rgba(15,110,100,.25)}
+header::after{content:"y = ax² + bx + c";position:absolute;left:14px;bottom:-4px;font:italic 700 26px/1 KaTeX_Main,serif;color:#fff;opacity:.13;white-space:nowrap;pointer-events:none}
+.tag{display:inline-block;font-size:12px;background:rgba(255,255,255,.2);border-radius:20px;padding:0 10px;line-height:1.7}
+.ch{position:absolute;right:8px;bottom:0;height:116px;width:auto;filter:drop-shadow(0 2px 4px rgba(0,0,0,.25))}
+h1{font:400 28px/1.25 Nalgae,system-ui,sans-serif;margin:6px 0 0;letter-spacing:-.5px}
+header .sub{font-size:15px;opacity:.9}
+.chip{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;background:#fff;color:#0b5a52;border-radius:8px;padding:0 10px;line-height:1.8}
+.guide{margin:0 0 4px;font-size:14px;color:var(--sub);line-height:1.6}.guide b{color:var(--main)}.intro{margin:0 0 10px;padding:12px 14px;background:#fff8e6;border:1px solid #f0dca0;border-radius:12px;font-size:14px;line-height:1.7;color:#5a4a1a}.intro b{color:#b8741a}
+footer{text-align:center;color:var(--sub);font-size:13px;margin:18px 0 6px}
+#gate{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px;margin:0 0 10px}
+#gate h2{margin:0 0 4px;font:400 24px Nalgae,system-ui,sans-serif}
+#gate p{margin:4px 0 10px;color:var(--sub);font-size:14px;line-height:1.6}
+#gate .row,#gate .names{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+#gate input{width:100%;box-sizing:border-box;font:inherit;font-size:18px;letter-spacing:4px;text-align:center;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-top:6px}
+#go{width:100%;margin-top:10px;padding:12px;background:var(--main);color:var(--bg);font-weight:700;border:0}
+#go:disabled{opacity:.4}
+#who{font-size:13px;color:var(--sub);margin:0 0 6px}#who a{color:var(--main);cursor:pointer;text-decoration:underline}
+.fb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0}
+#nav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0}#out{grid-column:1/-1;min-width:0}
+button{font:inherit;padding:8px 0;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+button[aria-pressed=true]{background:var(--main);color:var(--bg);font-weight:700}
+.s{background:var(--card);border:1.5px solid var(--k);border-radius:12px;padding:8px 10px;margin:0 0 10px}
+.s>b{display:inline-block;background:color-mix(in srgb,var(--k) 18%,transparent);border-radius:6px;padding:0 8px}
+.katex-html{white-space:nowrap}
+.fit .ln{display:inline-block}.fit.mid{display:block;text-align:center;margin:.4em 0}
+.katex-display{overflow-x:auto;overflow-y:hidden;margin:.4em 0;padding:2px 0}
+svg[role=img]{display:block;width:100%;max-width:360px;margin:6px auto;fill:var(--ink);font-size:13px}
+.gw{position:relative;max-width:360px;margin:6px auto}.gw svg{margin:0}.ax{position:absolute;white-space:nowrap;font-size:13px;line-height:1.2;transform:translate(-50%,-50%)}.gw text{font-family:KaTeX_Main,serif;font-size:15px}.lb{position:absolute;white-space:nowrap;font-size:12px;line-height:1.2;background:var(--card);border-radius:4px;padding:0 2px}.lb .katex-display{margin:0}
+#full{width:100%;margin-bottom:10px}
+@font-face{font-family:Nalgae;src:url(nalgae.ttf)}
+.hw .s{font-family:Nalgae,system-ui,sans-serif;font-size:19px;line-height:2}
+.syn{color:#2747c9;margin:6px 0;line-height:1.5}.syn table{border-collapse:collapse;margin:0 auto}.syn td{text-align:right;padding:1px 8px;min-width:1.4em;white-space:nowrap}.syn td.dv{border-right:.5px solid}.syn td.ul{border-bottom:.5px solid}.syn td.rm{border-left:.5px solid;border-bottom:.5px solid}.syn td{border-color:rgba(39,71,201,.7)}.syn .katex-html>.base{padding:0!important}@media (prefers-color-scheme:dark){.syn{color:#9db2ff}.syn td{border-color:rgba(157,178,255,.7)}}
+.hw .s .katex-html>.base{padding:4px 0}.hw .lb .katex-html>.base,.hw .ax .katex-html>.base{padding:0}
+.hw .katex .hangul_fallback{font-family:Nalgae}
+.hw .s .katex{color:#2747c9}.hw .lb .katex,.hw .ax .katex{color:inherit}
+@media (prefers-color-scheme:dark){.hw .s .katex{color:#9db2ff}.hw .lb .katex,.hw .ax .katex{color:inherit}}
+.hw .s>b{margin-bottom:6px}
+.hw .pt{font-family:Nalgae,system-ui,sans-serif}
+.hw .s .katex{font-size:1em}
+.hw .katex-display>.katex{font-size:1em}
+.hw .lb .katex,.hw .ax .katex{font-size:1.21em}
+.em{color:#d0342c;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+#nav button.v{position:relative}#nav button.v::before{content:"★";position:absolute;top:1px;left:5px;font-size:10px;line-height:1;color:#e0a100}#nav button.v[aria-pressed=true]::before{color:var(--bg)}
+.vd iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:8px;margin:6px 0 2px}.vd button{width:100%;margin:6px 0 2px}.vd a{font-size:13px;color:var(--main)}
+</style></head><body><main>
+<header><img class="ch" src="iseul-character.png" alt="이슬샘"><span class="tag">학림수학</span><h1>수학은 이슬샘~!</h1><div class="sub">이슬샘 문제 해설집<br>(K반 공수1 정규수업)</div><span class="chip">여러 가지 방정식</span></header>
+<section id="gate" hidden></section><div id="app" hidden><div id="who"></div><p class="intro">이 페이지는 이슬샘 수업을 듣는 친구들의 과제를 돕기 위해 만들었어요.<br><b>해설부터 보면 내 실력이 안 늘어요!</b><br>끝까지 고민해 보고, 꼭 막힐 때만<br><b>힌트 → 이렇게 풀자 → 전체 해설</b> 순서로 열어 보세요.😊<br><b>🔒 외부 공유 금지!</b> 우리 반 친구들만 봐요.</p><p class="guide"><b>①</b> 문제 번호 선택 → <b>②</b> 힌트 보기 → <b>③</b> 이렇게 풀자 →<br><b>④</b> 스스로 풀고 전체 해설로 확인</p>
+<div id="nav"><div id="out"></div></div>
+<footer>학림수학 김이슬T · 010-3399-3825</footer></div><iframe name="hf" hidden></iframe>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>
+const r=String.raw;
+// h:힌트 p:문제읽기 d:설계 s:풀이 g:그래프 c:검산 k:POINT a:답
+const Q={};
+const E=(n,h,p,d,s,k,a,c)=>{Q[n]=Object.assign({h,p,d,s,k,a},c?{c}:{})};
+// 조립제법 표
+const J=(a,co)=>{const b=[co[0]],m=[];for(let i=1;i<co.length;i++){m.push(b[i-1]*a);b.push(co[i]+b[i-1]*a)}
+return "$$\\begin{array}{r|"+"r".repeat(co.length)+"} "+a+" & "+co.join(" & ")+" \\\\  & & "+m.join(" & ")+" \\\\ \\hline  & "+b.join(" & ")+" \\end{array}$$"};
+E(461,r`공통인수 $x$ 로 먼저 묶어요.`,r`$x^3-x^2-6x=0$
+구하는 것: 해`,r`① 공통인수 ② 인수분해 ③ 해`,
+r`① 모든 항에 $x$ 가 있으니 묶어요.
+$$x(x^2-x-6)=0$$
+② 괄호 안: 곱 $-6$, 합 $-1$ 인 두 수는 $-3$ 과 $2$
+$$x(x-3)(x+2)=0$$
+③ 곱이 $0$ 이면 셋 중 하나가 $0$
+$$x=0\ \text{또는}\ x=3\ \text{또는}\ x=-2$$`,
+r`$ABC=0$ 이면 $A=0$ 또는 $B=0$ 또는 $C=0$`,r`$x=-2,\ 0,\ 3$`,r`양변을 $x$ 로 나누면 해 $x=0$ 이 사라져요.`);
+E(462,r`두 항씩 묶어 보세요.`,r`$x^3+4x^2-x-4=0$
+구하는 것: 해`,r`① 두 항씩 묶기 ② 공통인수 ③ 해`,
+r`① 앞의 두 항, 뒤의 두 항을 묶어요.
+$$x^2(x+4)-(x+4)=0$$
+② $(x+4)$ 가 공통
+$$(x+4)(x^2-1)=0$$
+③ 합차 공식
+$$(x+4)(x-1)(x+1)=0$$
+$$\therefore\ x=-4,\ -1,\ 1$$`,
+r`두 항씩 묶어 같은 괄호를 만든다`,r`$x=-4,\ -1,\ 1$`);
+E(463,r`$x=1$ 을 넣어 보세요.`,r`$x^3-2x^2+1=0$
+구하는 것: 해`,r`① 근 하나 찾기 ② 조립제법 ③ 이차방정식`,
+r`① $x=1$ 을 넣으면
+$$1-2+1=0$$
+이므로 $x-1$ 이 인수예요.
+② 조립제법 ($x$항이 없으니 $0$ 을 써요)
+${J(1,[1,-2,0,1])}
+$$(x-1)(x^2-x-1)=0$$
+③ $x^2-x-1=0$ 은 근의 공식
+$$x=\dfrac{1\pm\sqrt{1+4}}{2}=\dfrac{1\pm\sqrt5}{2}$$
+$$\therefore\ x=1,\ \dfrac{1\pm\sqrt5}{2}$$`,
+r`상수항의 약수를 넣어 근 하나를 찾는다`,r`$x=1,\ \dfrac{1\pm\sqrt5}{2}$`,r`빠진 차수의 계수는 $0$ 으로 꼭 써요.`);
+E(464,r`$x=1$ 을 넣어 보세요.`,r`$2x^3-x^2-3x+2=0$
+구하는 것: 해`,r`① 근 하나 찾기 ② 조립제법 ③ 근의 공식`,
+r`① $x=1$ 을 넣으면
+$$2-1-3+2=0$$
+② 조립제법
+${J(1,[2,-1,-3,2])}
+$$(x-1)(2x^2+x-2)=0$$
+③ $2x^2+x-2=0$
+$$x=\dfrac{-1\pm\sqrt{1+16}}{4}=\dfrac{-1\pm\sqrt{17}}{4}$$
+$$\therefore\ x=1,\ \dfrac{-1\pm\sqrt{17}}{4}$$`,
+r`근 하나를 찾으면 이차방정식이 남는다`,r`$x=1,\ \dfrac{-1\pm\sqrt{17}}{4}$`);
+E(465,r`$x=-2$ 를 넣어 보세요.`,r`$x^3+4x^2+6x+4=0$
+구하는 것: 해`,r`① 근 하나 찾기 ② 조립제법 ③ 근의 공식`,
+r`① 모든 계수가 양수 → 음수를 넣어요.
+$x=-2$ 를 넣으면
+$$-8+16-12+4=0$$
+② 조립제법
+${J(-2,[1,4,6,4])}
+$$(x+2)(x^2+2x+2)=0$$
+③ $x^2+2x+2=0$
+$$x=-1\pm\sqrt{1-2}=-1\pm i$$
+$$\therefore\ x=-2,\ -1\pm i$$`,
+r`계수가 모두 양수면 근은 음수부터`,r`$x=-2,\ -1\pm i$`);
+E(466,r`$x$ 로 묶으면 세제곱의 차가 보여요.`,r`$x^4-8x=0$
+구하는 것: 해`,r`① 공통인수 ② 세제곱의 차 ③ 해`,
+r`① $x$ 로 묶어요.
+$$x(x^3-8)=0$$
+② $a^3-b^3=(a-b)(a^2+ab+b^2)$
+$$x(x-2)(x^2+2x+4)=0$$
+③ $x^2+2x+4=0$
+$$x=-1\pm\sqrt{1-4}=-1\pm\sqrt3\,i$$
+$$\therefore\ x=0,\ 2,\ -1\pm\sqrt3\,i$$`,
+r`$x^3-8=(x-2)(x^2+2x+4)$`,r`$x=0,\ 2,\ -1\pm\sqrt3\,i$`,r`$x^4=8x$ 에서 $x$ 로 나누면 안 돼요.`);
+E(467,r`$x=1$ 을 넣어 보세요.`,r`$x^3-2x^2-5x+6=0$
+구하는 것: 해`,r`① 근 하나 찾기 ② 조립제법 ③ 인수분해`,
+r`① $x=1$ 을 넣으면
+$$1-2-5+6=0$$
+② 조립제법
+${J(1,[1,-2,-5,6])}
+$$(x-1)(x^2-x-6)=0$$
+③ 다시 인수분해
+$$(x-1)(x-3)(x+2)=0$$
+$$\therefore\ x=-2,\ 1,\ 3$$`,
+r`조립제법 뒤에도 인수분해가 되는지 확인`,r`$x=-2,\ 1,\ 3$`);
+E(468,r`$x=1$ 과 $x=-1$ 을 넣어 보세요.`,r`$x^4-x^3-7x^2+x+6=0$
+구하는 것: 해`,r`① 조립제법 ($x=1$) ② 조립제법 ($x=-1$) ③ 인수분해`,
+r`① $x=1$ 을 넣으면
+$$1-1-7+1+6=0$$
+${J(1,[1,-1,-7,1,6])}
+$$(x-1)(x^3-7x-6)=0$$
+② $x^3-7x-6$ 에 $x=-1$ 을 넣으면
+$$-1+7-6=0$$
+${J(-1,[1,0,-7,-6])}
+③
+$$(x-1)(x+1)(x^2-x-6)=0$$
+$$(x-1)(x+1)(x-3)(x+2)=0$$
+$$\therefore\ x=-2,\ -1,\ 1,\ 3$$`,
+r`사차식은 조립제법을 두 번`,r`$x=-2,\ -1,\ 1,\ 3$`);
+E(469,r`$x^2=X$ 로 놓은 과정을 따라가요.`,r`$x^4-6x^2+8=0$
+$x^2=X$ 로 놓고 푸는 과정
+구하는 것: (가)~(다)`,r`① 인수분해 ② $X$ 구하기 ③ $x$ 구하기`,
+r`① $x^2=X$ 로 놓으면
+$$X^2-6X+8=0$$
+곱 $8$, 합 $-6$ 인 두 수는 $-2$ 와 $-4$
+$$(X-2)(X-4)=0$$
+(가) $=X-4$
+② $X=2$ 또는 $X=4$
+(나) $=4$
+③ $X$ 는 $x^2$ 이었어요.
+$x^2=2$ 에서 $x=\pm\sqrt2$
+$x^2=4$ 에서 $x=\pm2$
+(다) $=\pm2$`,
+r`$X$ 를 구한 뒤 $x$ 로 꼭 되돌린다`,r`(가) $X-4$
+(나) $4$
+(다) $\pm2$`);
+E(470,r`$-6x^2$ 을 $-2x^2-4x^2$ 으로 쪼개요.`,r`$x^4-6x^2+1=0$ 을 푸는 과정
+구하는 것: (가)~(라)`,r`① 완전제곱식 ② 합차 공식 ③ 근의 공식`,
+r`① $-6x^2=-2x^2-4x^2$
+$$(x^4-2x^2+1)-4x^2=0$$
+$$(x^2-1)^2-(2x)^2=0$$
+(가) $=1$
+(나) $=2$
+② 합차 공식
+$$(x^2+2x-1)(x^2-2x-1)=0$$
+(다) $=x^2-2x-1$
+③ $x^2+2x-1=0$ 에서
+$$x=-1\pm\sqrt2$$
+$x^2-2x-1=0$ 에서
+$$x=1\pm\sqrt2$$
+(라) $=1\pm\sqrt2$`,
+r`$A^2-B^2$ 꼴을 만들어 합차 공식`,r`(가) $1$
+(나) $2$
+(다) $x^2-2x-1$
+(라) $1\pm\sqrt2$`);
+E(471,r`$x^2=t$ 로 치환해요.`,r`$x^4-8x^2-9=0$
+구하는 것: 해`,r`① $t$ 로 치환 ② 인수분해 ③ $x$ 로 되돌리기`,
+r`① $x^2=t$ 로 놓으면
+$$t^2-8t-9=0$$
+② 인수분해
+$$(t-9)(t+1)=0$$
+$$t=9\ \text{또는}\ t=-1$$
+③ $x^2=9$ 에서 $x=\pm3$
+$x^2=-1$ 에서 $x=\pm i$
+$$\therefore\ x=\pm3,\ \pm i$$`,
+r`복이차식은 $x^2=t$`,r`$x=\pm3,\ \pm i$`,r`$t<0$ 이어도 버리지 않아요. 허근이 나와요.`);
+const bi=(n,sq,sub,A,B,roots,ans,p,hint)=>E(n,hint,p,r`① 완전제곱식 만들기 ② 합차 공식 ③ 근의 공식`,
+r`$x^2=t$ 로 놓아도 인수분해가 안 돼요.
+→ 완전제곱식을 만들어요.
+① 
+$$${sq}$$
+$$${sub}$$
+② 합차 공식
+$$(${A})(${B})=0$$
+③ 각각 근의 공식
+${roots}
+$$\therefore\ x=${ans}$$`,r`더하고 빼서 $A^2-B^2$ 을 만든다`,"$x="+ans+"$");
+bi(472,r`(x^4+6x^2+9)-x^2=0`,r`(x^2+3)^2-x^2=0`,r`x^2+x+3`,r`x^2-x+3`,
+r`$x^2+x+3=0$ 에서
+$$x=\dfrac{-1\pm\sqrt{11}\,i}{2}$$
+$x^2-x+3=0$ 에서
+$$x=\dfrac{1\pm\sqrt{11}\,i}{2}$$`,r`\dfrac{-1\pm\sqrt{11}\,i}{2},\ \dfrac{1\pm\sqrt{11}\,i}{2}`,r`$x^4+5x^2+9=0$
+구하는 것: 해`,r`$5x^2=6x^2-x^2$ 으로 쪼개요.`);
+E(473,r`그대로 완전제곱식이에요.`,r`$x^4-2x^2+1=0$
+구하는 것: 해`,r`① 완전제곱식 ② 합차 공식 ③ 해`,
+r`① $x^2=t$ 로 놓으면
+$$t^2-2t+1=0$$
+$$(t-1)^2=0$$
+② 되돌리면
+$$(x^2-1)^2=0$$
+$$(x-1)^2(x+1)^2=0$$
+③
+$$\therefore\ x=1\text{(중근)},\ -1\text{(중근)}$$`,
+r`$(x^2-1)^2$ 은 각 근이 두 번씩`,r`$x=\pm1$ (각각 중근)`);
+bi(474,r`(x^4+4x^2+4)-x^2=0`,r`(x^2+2)^2-x^2=0`,r`x^2+x+2`,r`x^2-x+2`,
+r`$x^2+x+2=0$ 에서
+$$x=\dfrac{-1\pm\sqrt7\,i}{2}$$
+$x^2-x+2=0$ 에서
+$$x=\dfrac{1\pm\sqrt7\,i}{2}$$`,r`\dfrac{-1\pm\sqrt7\,i}{2},\ \dfrac{1\pm\sqrt7\,i}{2}`,r`$x^4+3x^2+4=0$
+구하는 것: 해`,r`$3x^2=4x^2-x^2$ 으로 쪼개요.`);
+E(475,r`$x^2$ 으로 나눈 뒤 $x+\dfrac1x$ 로 묶어요.`,r`$x^4-2x^3-x^2-2x+1=0$ 을 푸는 과정
+구하는 것: (가)~(라)`,r`① $x^2$ 으로 나누기 ② $x+\dfrac1x=X$ ③ $x$ 구하기`,
+r`① $x^2$ 으로 나누면
+$$\left(x^2+\dfrac1{x^2}\right)-2\left(x+\dfrac1x\right)-1=0$$
+② 곱셈공식 변형
+$$x^2+\dfrac1{x^2}=\left(x+\dfrac1x\right)^2-2$$
+$$\left(x+\dfrac1x\right)^2-2\left(x+\dfrac1x\right)-3=0$$
+(가) $=3$
+$X^2-2X-3=0$
+$$(X+1)(X-3)=0$$
+(나) $=3$
+③ $X=3$ 일 때
+$$x+\dfrac1x=3$$
+양변에 $x$ 를 곱하면
+$$x^2-3x+1=0$$
+(다) $=1$
+$$x=\dfrac{3\pm\sqrt5}{2}$$
+(라) $=\dfrac{3\pm\sqrt5}{2}$`,
+r`계수가 좌우 대칭 → $x^2$ 으로 나눈다`,r`(가) $3$
+(나) $3$
+(다) $1$
+(라) $\dfrac{3\pm\sqrt5}{2}$`);
+// 상반방정식
+const sb=(n,h,p,eq,div,tq,fac,cases,ans,a,k)=>E(n,h,p,r`① $x^2$ 으로 나누기 ② $x+\dfrac1x=t$ ③ $x$ 구하기`,
+r`$x=0$ 은 근이 아니므로 $x^2$ 으로 나눠요.
+① 
+$$${div}$$
+② $x+\dfrac1x=t$ 로 놓으면
+$$x^2+\dfrac1{x^2}=t^2-2$$
+$$${tq}$$
+$$${fac}$$
+③ 양변에 $x$ 를 곱해서 풀어요.
+${cases}
+$$\therefore\ ${ans}$$`,k||r`계수가 좌우 대칭 → $x+\dfrac1x=t$`,a);
+sb(476,r`계수가 $1,5,-4,5,1$ 로 대칭이에요.`,r`$x^4+5x^3-4x^2+5x+1=0$
+구하는 것: 해`,"",r`\left(x^2+\dfrac1{x^2}\right)+5\left(x+\dfrac1x\right)-4=0`,r`t^2+5t-6=0`,r`(t+6)(t-1)=0`,
+r`(i) $t=-6$ 일 때
+$$x^2+6x+1=0$$
+$$x=-3\pm2\sqrt2$$
+(ii) $t=1$ 일 때
+$$x^2-x+1=0$$
+$$x=\dfrac{1\pm\sqrt3\,i}{2}$$`,r`x=-3\pm2\sqrt2,\ \dfrac{1\pm\sqrt3\,i}{2}`,r`$x=-3\pm2\sqrt2,\ \dfrac{1\pm\sqrt3\,i}{2}$`);
+sb(477,r`계수가 $1,-7,12,-7,1$ 로 대칭이에요.`,r`$x^4-7x^3+12x^2-7x+1=0$
+구하는 것: 해`,"",r`\left(x^2+\dfrac1{x^2}\right)-7\left(x+\dfrac1x\right)+12=0`,r`t^2-7t+10=0`,r`(t-2)(t-5)=0`,
+r`(i) $t=2$ 일 때
+$$x^2-2x+1=0$$
+$$x=1\ \text{(중근)}$$
+(ii) $t=5$ 일 때
+$$x^2-5x+1=0$$
+$$x=\dfrac{5\pm\sqrt{21}}{2}$$`,r`x=1\text{(중근)},\ \dfrac{5\pm\sqrt{21}}{2}`,r`$x=1$ (중근), $\dfrac{5\pm\sqrt{21}}{2}$`);
+E(478,r`$x=1$ 을 넣어 보세요.`,r`$x^3-2x^2-5x+6=0$
+구하는 것: 가장 큰 근 + 가장 작은 근`,r`① 조립제법 ② 세 근 ③ 더하기`,
+r`① $x=1$ 을 넣으면 $0$
+${J(1,[1,-2,-5,6])}
+② 
+$$(x-1)(x^2-x-6)=0$$
+$$(x-1)(x-3)(x+2)=0$$
+$$x=-2,\ 1,\ 3$$
+③ 가장 큰 근은 $3$, 가장 작은 근은 $-2$
+$$\therefore\ 3+(-2)=1$$`,r`근을 모두 구해 크기를 비교`,r`① $1$`);
+E(479,r`$x=1$ 을 넣어 보세요.`,r`$x^3+4x^2+x-6=0$
+구하는 것: 가장 큰 근 + 가장 작은 근`,r`① 조립제법 ② 세 근 ③ 더하기`,
+r`① $x=1$ 을 넣으면
+$$1+4+1-6=0$$
+${J(1,[1,4,1,-6])}
+② 
+$$(x-1)(x^2+5x+6)=0$$
+$$(x-1)(x+2)(x+3)=0$$
+$$x=-3,\ -2,\ 1$$
+③ 가장 큰 근은 $1$, 가장 작은 근은 $-3$
+$$\therefore\ 1+(-3)=-2$$`,r`음수는 절댓값이 클수록 작다`,r`$-2$`);
+E(480,r`$x=1$ 과 $x=-2$ 를 넣어 보세요.`,r`$x^4+3x^3+3x^2-x-6=0$
+구하는 것: 모든 **실근**의 합`,r`① 조립제법 두 번 ② 남은 이차식 판별 ③ 실근의 합`,
+r`① $x=1$ 을 넣으면 $0$
+${J(1,[1,3,3,-1,-6])}
+$x=-2$ 를 넣어도 $0$
+${J(-2,[1,4,7,6])}
+$$(x-1)(x+2)(x^2+2x+3)=0$$
+② $x^2+2x+3=0$ 은
+$$\dfrac D4=1-3=-2<0$$
+→ 허근 (합에 넣지 않아요)
+③ 실근은 $1,\ -2$
+$$\therefore\ 1+(-2)=-1$$`,r`'실근'만 물으면 판별식으로 허근 제외`,r`② $-1$`,r`'모든 근의 합'이 아니라 '실근의 합'이에요.`);
+E(481,r`$x=1$ 을 넣어 보세요.`,r`$x^3+x^2+2x-4=0$
+해: $x=\alpha$ 또는 $x=\beta\pm\sqrt\gamma\,i$
+구하는 것: $\alpha+\beta+\gamma$`,r`① 조립제법 ② 허근 구하기 ③ 비교`,
+r`① $x=1$ 을 넣으면
+$$1+1+2-4=0$$
+${J(1,[1,1,2,-4])}
+② 
+$$(x-1)(x^2+2x+4)=0$$
+$x^2+2x+4=0$ 에서
+$$x=-1\pm\sqrt3\,i$$
+③ 비교하면
+$$\alpha=1,\ \beta=-1,\ \gamma=3$$
+$$\therefore\ \alpha+\beta+\gamma=3$$`,r`실근 $\alpha$ 와 허근 $\beta\pm\sqrt\gamma i$ 를 비교`,r`$3$`);
+E(482,r`근 $1,\ 2$ 를 대입해요.`,r`$x^3+ax^2+bx-6=0$ 의 두 근 $1,\ 2$
+나머지 한 근 $\alpha$
+구하는 것: $\alpha+a+b$`,r`① 대입해서 $a,b$ ② 남은 근 ③ 계산`,
+r`① $x=1$ 대입
+$$1+a+b-6=0\ \Rightarrow\ a+b=5$$
+$x=2$ 대입
+$$8+4a+2b-6=0\ \Rightarrow\ 2a+b=-1$$
+두 식을 빼면
+$$a=-6,\quad b=11$$
+② 조립제법으로 나머지 근
+${J(1,[1,-6,11,-6])}
+$$(x-1)(x^2-5x+6)=0$$
+$$(x-1)(x-2)(x-3)=0$$
+$$\alpha=3$$
+③
+$$\therefore\ \alpha+a+b=3-6+11=8$$`,r`주어진 근은 대입하면 성립`,r`④ $8$`);
+E(483,r`$x=1,\ 2$ 를 대입해 $a,b$ 부터 구해요.`,r`$x^4-3x^3-x^2+ax+b=0$ 의 두 근 $1,\ 2$
+구하는 것: 나머지 두 근의 곱`,r`① 대입 ② 조립제법 두 번 ③ 곱`,
+r`① $x=1$ 대입
+$$1-3-1+a+b=0\ \Rightarrow\ a+b=3$$
+$x=2$ 대입
+$$16-24-4+2a+b=0\ \Rightarrow\ 2a+b=12$$
+$$a=9,\quad b=-6$$
+② 
+${J(1,[1,-3,-1,9,-6])}
+${J(2,[1,-2,-3,6])}
+$$(x-1)(x-2)(x^2-3)=0$$
+③ 나머지 두 근은 $x^2-3=0$ 의 근
+$$x=\pm\sqrt3$$
+$$\therefore\ \sqrt3\times(-\sqrt3)=-3$$`,r`두 근을 알면 조립제법 두 번`,r`$-3$`);
+E(484,r`$x^2-3x$ 가 반복돼요.`,r`$(x^2-3x)^2-2(x^2-3x)-8=0$
+구하는 것: 모든 **양의 근**의 합`,r`① $t$ 로 치환 ② $t$ 구하기 ③ $x$ 구하기`,
+r`① $x^2-3x=t$ 로 놓으면
+$$t^2-2t-8=0$$
+② 
+$$(t-4)(t+2)=0$$
+$$t=4\ \text{또는}\ t=-2$$
+③ (i) $x^2-3x=4$
+$$(x-4)(x+1)=0\ \Rightarrow\ x=4,\ -1$$
+(ii) $x^2-3x=-2$
+$$(x-1)(x-2)=0\ \Rightarrow\ x=1,\ 2$$
+양의 근은 $1,\ 2,\ 4$
+$$\therefore\ 1+2+4=7$$`,r`반복되는 식은 $t$`,r`③ $7$`,r`$x=-1$ 은 음수라서 빼요.`);
+E(485,r`$x^2+x=t$ 로 치환해요.`,r`$(x^2+x+1)^2-4(x^2+x)-9=0$
+실근의 곱 $a$, 허근의 합 $b$
+구하는 것: $b-a$`,r`① $t$ 로 치환 ② $t$ 구하기 ③ 실근·허근 구분`,
+r`① $x^2+x=t$ 로 놓으면
+$$(t+1)^2-4t-9=0$$
+$$t^2-2t-8=0$$
+② 
+$$(t-4)(t+2)=0$$
+③ (i) $x^2+x-4=0$
+$$D=1+16=17>0$$
+→ 실근, 곱 $a=-4$
+(ii) $x^2+x+2=0$
+$$D=1-8=-7<0$$
+→ 허근, 합 $b=-1$
+$$\therefore\ b-a=-1-(-4)=3$$`,r`판별식으로 실근·허근 구분 후 근과 계수`,r`④ $3$`);
+E(486,r`$x$ 와 $(x+6)$, $(x+2)$ 와 $(x+4)$ 를 짝지어요.`,r`$x(x+2)(x+4)(x+6)+15=0$ 의 **정수**인 해 $\alpha,\beta$
+구하는 것: $\alpha^2+\beta^2$`,r`① 짝지어 전개 ② $t$ 치환 ③ 정수 해`,
+r`① 상수의 합이 같게 짝지어요. $(0+6=2+4)$
+$$\{x(x+6)\}\{(x+2)(x+4)\}+15=0$$
+$$(x^2+6x)(x^2+6x+8)+15=0$$
+② $x^2+6x=t$ 로 놓으면
+$$t(t+8)+15=0$$
+$$(t+3)(t+5)=0$$
+③ (i) $x^2+6x+5=0$
+$$(x+1)(x+5)=0\ \Rightarrow\ x=-1,\ -5$$
+(ii) $x^2+6x+3=0$
+$$x=-3\pm\sqrt6$$
+→ 정수가 아니에요.
+$$\therefore\ (-1)^2+(-5)^2=26$$`,r`네 일차식의 곱 → 상수의 합이 같게 짝짓기`,r`④ $26$`);
+E(487,r`상수의 합이 같게 짝지어요.`,r`$(x-1)(x-3)(x+5)(x+7)+55=0$
+구하는 것: 모든 근의 곱`,r`① 짝지어 전개 ② $t$ 치환 ③ 근의 곱`,
+r`① $(-1+5=-3+7=4)$
+$$\{(x-1)(x+5)\}\{(x-3)(x+7)\}+55=0$$
+$$(x^2+4x-5)(x^2+4x-21)+55=0$$
+② $x^2+4x=t$ 로 놓으면
+$$(t-5)(t-21)+55=0$$
+$$t^2-26t+160=0$$
+$$(t-10)(t-16)=0$$
+③ (i) $x^2+4x-10=0$ 의 두 근의 곱 $-10$
+(ii) $x^2+4x-16=0$ 의 두 근의 곱 $-16$
+$$\therefore\ (-10)\times(-16)=160$$`,r`근을 다 구하지 말고 근과 계수의 관계`,r`⑤ $160$`);
+E(488,r`$x^2=t$ 로 치환해요.`,r`$x^4+3x^2-4=0$
+구하는 것: 두 **실근**의 곱`,r`① $t$ 치환 ② 인수분해 ③ 실근`,
+r`① $x^2=t$ 로 놓으면
+$$t^2+3t-4=0$$
+② 
+$$(t+4)(t-1)=0$$
+$$(x^2+4)(x^2-1)=0$$
+③ $x^2=1$ 에서 $x=\pm1$ (실근)
+$x^2=-4$ 에서 $x=\pm2i$ (허근)
+$$\therefore\ 1\times(-1)=-1$$`,r`$x^2>0$ 인 쪽이 실근`,r`$-1$`);
+E(489,r`$-x^2=8x^2-9x^2$ 으로 쪼개요.`,r`$x^4-x^2+16=0$ 의 근 $\alpha,\ \overline\alpha,\ \beta,\ \overline\beta$
+구하는 것: $\alpha\overline\alpha+\beta\overline\beta$`,r`① 완전제곱식 ② 합차 공식 ③ 근의 곱`,
+r`① 
+$$(x^4+8x^2+16)-9x^2=0$$
+$$(x^2+4)^2-(3x)^2=0$$
+② 
+$$(x^2+3x+4)(x^2-3x+4)=0$$
+③ 두 식 모두 $D=9-16<0$
+→ 각각 켤레인 두 허근
+$\alpha,\ \overline\alpha$ 는 $x^2+3x+4=0$ 의 근
+$$\alpha\overline\alpha=4$$
+$\beta,\ \overline\beta$ 는 $x^2-3x+4=0$ 의 근
+$$\beta\overline\beta=4$$
+$$\therefore\ 4+4=8$$`,r`켤레근의 곱은 근과 계수의 관계`,r`⑤ $8$`);
+E(490,r`$6x^2=10x^2-4x^2$ 으로 쪼개요.`,r`$x^4+6x^2+25=0$ 의 네 근 $\alpha,\beta,\gamma,\delta$
+구하는 것: $\alpha^2+\beta^2+\gamma^2+\delta^2$`,r`① 인수분해 ② 근과 계수 ③ 더하기`,
+r`① 
+$$(x^4+10x^2+25)-4x^2=0$$
+$$(x^2+5)^2-(2x)^2=0$$
+$$(x^2+2x+5)(x^2-2x+5)=0$$
+② $x^2+2x+5=0$ 의 두 근 $\alpha,\beta$
+$$\alpha+\beta=-2,\quad\alpha\beta=5$$
+$$\alpha^2+\beta^2=4-10=-6$$
+$x^2-2x+5=0$ 의 두 근 $\gamma,\delta$
+$$\gamma+\delta=2,\quad\gamma\delta=5$$
+$$\gamma^2+\delta^2=4-10=-6$$
+③
+$$\therefore\ -6+(-6)=-12$$`,r`$a^2+b^2=(a+b)^2-2ab$`,r`$-12$`,r`허근이라 제곱의 합이 음수가 될 수 있어요.`);
+E(491,r`$x^2=t$ 로 치환해요.`,r`$x^4+2x^2-15=0$
+구하는 것: 두 **실근**의 곱`,r`① $t$ 치환 ② 인수분해 ③ 실근`,
+r`① $x^2=t$ 로 놓으면
+$$t^2+2t-15=0$$
+② 
+$$(t+5)(t-3)=0$$
+③ $x^2=3$ 에서 $x=\pm\sqrt3$ (실근)
+$x^2=-5$ 는 허근
+$$\therefore\ \sqrt3\times(-\sqrt3)=-3$$`,r`$x^2>0$ 인 쪽이 실근`,r`③ $-3$`);
+E(492,r`$-12x^2=-8x^2-4x^2$ 으로 쪼개요.`,r`$x^4-12x^2+16=0$ 의 두 **양의 근** $\alpha,\beta$
+구하는 것: $\alpha+\beta$`,r`① 완전제곱식 ② 근 구하기 ③ 양의 근 고르기`,
+r`① 
+$$(x^4-8x^2+16)-4x^2=0$$
+$$(x^2-4)^2-(2x)^2=0$$
+$$(x^2+2x-4)(x^2-2x-4)=0$$
+② $x^2+2x-4=0$ 에서
+$$x=-1\pm\sqrt5$$
+$x^2-2x-4=0$ 에서
+$$x=1\pm\sqrt5$$
+③ $\sqrt5=2.2\cdots$ 이므로 양수는
+$$-1+\sqrt5,\quad1+\sqrt5$$
+$$\therefore\ \alpha+\beta=2\sqrt5$$`,r`근을 구한 뒤 부호를 어림해 고른다`,r`$2\sqrt5$`);
+sb(493,r`계수가 대칭이에요.`,r`$x^4+5x^3+6x^2+5x+1=0$
+구하는 것: 두 **실근**의 합`,"",r`\left(x^2+\dfrac1{x^2}\right)+5\left(x+\dfrac1x\right)+6=0`,r`t^2+5t+4=0`,r`(t+1)(t+4)=0`,
+r`(i) $t=-1$ 일 때
+$$x^2+x+1=0$$
+$D=-3<0$ → 허근
+(ii) $t=-4$ 일 때
+$$x^2+4x+1=0$$
+$D=12>0$ → 실근
+두 실근의 합은 $-4$`,r`(\text{실근의 합})=-4`,r`③ $-4$`);
+sb(494,r`계수가 대칭이에요.`,r`$x^4-4x^3+2x^2-4x+1=0$
+두 실근의 합 $a$, 두 허근의 곱 $b$
+구하는 것: $a+b$`,"",r`\left(x^2+\dfrac1{x^2}\right)-4\left(x+\dfrac1x\right)+2=0`,r`t^2-4t=0`,r`t(t-4)=0`,
+r`(i) $t=0$ 일 때
+$$x^2+1=0$$
+→ 허근, 곱 $b=1$
+(ii) $t=4$ 일 때
+$$x^2-4x+1=0$$
+→ 실근, 합 $a=4$`,r`a+b=4+1=5`,r`$5$`);
+sb(495,r`$\alpha+\dfrac1\alpha$ 는 바로 $t$ 의 값이에요.`,r`$x^4+2x^3-x^2+2x+1=0$ 의 한 **실근** $\alpha$
+구하는 것: $\alpha+\dfrac1\alpha$`,"",r`\left(x^2+\dfrac1{x^2}\right)+2\left(x+\dfrac1x\right)-1=0`,r`t^2+2t-3=0`,r`(t+3)(t-1)=0`,
+r`(i) $t=1$ 일 때
+$$x^2-x+1=0$$
+$D=-3<0$ → 허근
+(ii) $t=-3$ 일 때
+$$x^2+3x+1=0$$
+$D=5>0$ → 실근
+실근 $\alpha$ 는 $t=-3$ 에서 나와요.`,r`\alpha+\dfrac1\alpha=-3`,r`$-3$`);
+sb(496,r`계수가 대칭이에요.`,r`$x^4+5x^3-4x^2+5x+1=0$
+구하는 것: **실근**`,"",r`\left(x^2+\dfrac1{x^2}\right)+5\left(x+\dfrac1x\right)-4=0`,r`t^2+5t-6=0`,r`(t+6)(t-1)=0`,
+r`(i) $t=1$ 일 때
+$$x^2-x+1=0$$
+$D=-3<0$ → 허근
+(ii) $t=-6$ 일 때
+$$x^2+6x+1=0$$
+$$x=-3\pm2\sqrt2$$`,r`x=-3\pm2\sqrt2`,r`② $-3\pm2\sqrt2$`);
+E(497,r`$x=-1$ 을 넣어 보세요.`,r`$x^3-3x^2+(k-4)x+k=0$ 의 근이 모두 **실근**
+구하는 것: $k$ 의 범위`,r`① 근 하나 찾기 ② 조립제법 ③ 판별식`,
+r`① $x=-1$ 을 넣으면
+$$-1-3-(k-4)+k=0$$
+$k$ 가 있어도 항상 $0$
+② 조립제법
+$$\begin{array}{r|rrrr} -1 & 1 & -3 & k-4 & k \\  & & -1 & 4 & -k \\ \hline  & 1 & -4 & k & 0 \end{array}$$
+$$(x+1)(x^2-4x+k)=0$$
+③ $x=-1$ 은 실근
+→ $x^2-4x+k=0$ 도 실근이면 돼요.
+$$\dfrac D4=4-k\ge0$$
+$$\therefore\ k\le4$$`,r`(일차식)(이차식) → 이차식의 판별식`,r`④ $k\le4$`,r`'모두 실근'은 중근도 되니까 $D\ge0$`);
+E(498,r`두 항씩 묶어 보세요.`,r`$x^3+x^2+kx+k=0$ 이 실근 $1$개, 허근 $2$개
+구하는 것: 정수 $k$ 의 최솟값`,r`① 인수분해 ② 허근 조건 ③ 정수`,
+r`① 
+$$x^2(x+1)+k(x+1)=0$$
+$$(x+1)(x^2+k)=0$$
+② $x=-1$ 이 실근
+→ $x^2+k=0$ 이 허근
+$$x^2=-k<0$$
+$$\therefore\ k>0$$
+③
+$$(\text{정수 }k\text{의 최솟값})=1$$`,r`남은 이차방정식이 허근`,r`$1$`,r`$k=0$ 이면 $x=0$ (중근)이라 안 돼요.`);
+const dbl=(n,p,syn,quad,at,d,ans,sum,a)=>E(n,r`$x=1$ 이 항상 근이에요. 중근이 생기는 경우는 두 가지!`,p,r`① 조립제법 ② 중근인 두 경우 ③ 합`,
+r`① $x=1$ 을 넣으면 $k$ 와 관계없이 $0$
+$$${syn}$$
+$$(x-1)(${quad})=0$$
+② 중근이 되는 경우
+(i) 이차식도 $x=1$ 을 근으로 가질 때
+$x=1$ 대입
+$$${at}$$
+(ii) 이차식이 중근을 가질 때
+$$${d}$$
+③ 
+$$\therefore\ ${sum}$$`,r`① 겹치는 근 ② 이차식의 중근, 두 경우`,a,r`(ii)만 구하고 끝내기 쉬워요.`);
+dbl(499,r`$x^3-(1+3k)x+3k=0$ 이 중근
+구하는 것: $k$ 값의 합`,r`\begin{array}{r|rrrr} 1 & 1 & 0 & -1-3k & 3k \\  & & 1 & 1 & -3k \\ \hline  & 1 & 1 & -3k & 0 \end{array}`,r`x^2+x-3k`,r`1+1-3k=0\ \Rightarrow\ k=\dfrac23`,r`D=1+12k=0\ \Rightarrow\ k=-\dfrac1{12}`,"",r`\dfrac23+\left(-\dfrac1{12}\right)=\dfrac7{12}`,r`④ $\dfrac7{12}$`);
+E(500,r`$x=2$ 가 근이에요. 경우를 나눠요.`,r`$(x-2)(x^2-4kx+3k+1)=0$ 이 **서로 다른 두 실근**
+구하는 것: $k$`,r`① 이차식이 중근 ② 이차식이 $2$를 근으로 ③ 확인`,
+r`근이 $2$개가 되려면 하나가 겹쳐야 해요.
+① 이차식이 중근일 때
+$$\dfrac D4=4k^2-3k-1=0$$
+$$(4k+1)(k-1)=0$$
+(i) $k=-\dfrac14$
+$$x^2+x+\dfrac14=0\ \Rightarrow\ x=-\dfrac12$$
+근이 $2,\ -\dfrac12$ → 두 개 (성립)
+(ii) $k=1$
+$$x^2-4x+4=0\ \Rightarrow\ x=2$$
+근이 $2$ 하나뿐 (버려요)
+② 이차식이 $x=2$ 를 근으로 가질 때
+$$4-8k+3k+1=0\ \Rightarrow\ k=1$$
+(ii)와 같은 경우라 안 돼요.
+③
+$$\therefore\ k=-\dfrac14$$`,r`겹치는 근이 생기는 경우를 확인`,r`② $-\dfrac14$`,r`$k=1$ 이면 세 근이 모두 $2$ 예요.`);
+dbl(501,r`$x^3-(1+2k)x+2k=0$ 이 중근
+구하는 것: $k$ 값의 합`,r`\begin{array}{r|rrrr} 1 & 1 & 0 & -1-2k & 2k \\  & & 1 & 1 & -2k \\ \hline  & 1 & 1 & -2k & 0 \end{array}`,r`x^2+x-2k`,r`1+1-2k=0\ \Rightarrow\ k=1`,r`D=1+8k=0\ \Rightarrow\ k=-\dfrac18`,"",r`1+\left(-\dfrac18\right)=\dfrac78`,r`$\dfrac78$`);
+E(502,r`두 항씩 묶어 보세요.`,r`$x^3-x^2+2kx-2k=0$ 이 실근 $1$개, 허근 $2$개
+구하는 것: 정수 $k$ 의 최솟값`,r`① 인수분해 ② 허근 조건 ③ 정수`,
+r`① 
+$$x^2(x-1)+2k(x-1)=0$$
+$$(x-1)(x^2+2k)=0$$
+② $x^2+2k=0$ 이 허근
+$$x^2=-2k<0$$
+$$\therefore\ k>0$$
+③
+$$(\text{정수 }k\text{의 최솟값})=1$$`,r`남은 이차방정식이 허근`,r`$1$`);
+E(503,r`$x=1$ 이 항상 근이에요.`,r`$x^3+3x^2-2(k+2)x+2k=0$ 의 **서로 다른 실근이 한 개**
+구하는 것: $k$ 의 범위`,r`① 조립제법 ② 이차식 조건 ③ 겹치는 경우 확인`,
+r`① $x=1$ 을 넣으면 $0$
+$$\begin{array}{r|rrrr} 1 & 1 & 3 & -2k-4 & 2k \\  & & 1 & 4 & -2k \\ \hline  & 1 & 4 & -2k & 0 \end{array}$$
+$$(x-1)(x^2+4x-2k)=0$$
+② 실근이 $x=1$ 하나뿐이려면
+(i) 이차식이 허근
+$$\dfrac D4=4+2k<0\ \Rightarrow\ k<-2$$
+(ii) 이차식의 근이 $1$ 중근
+$(x-1)^2=x^2-2x+1$ 은 일차항이 달라요.
+→ 불가능
+③
+$$\therefore\ k<-2$$`,r`'서로 다른' 실근의 개수는 겹치는 근도 확인`,r`$k<-2$`,r`$k=-2$ 이면 근이 $1,\ -2$ 로 두 개예요.`);
+E(504,r`삼차방정식의 근과 계수의 관계를 써요.`,r`$x^3-5x^2-3x+9=0$ 의 세 근 $\alpha,\beta,\gamma$
+구하는 것: 네 식의 값`,r`① 합 ② 두 근끼리의 곱의 합 ③ 곱 ④ 통분`,
+r`$a=1,\ b=-5,\ c=-3,\ d=9$
+(1) $\alpha+\beta+\gamma=-\dfrac ba=5$
+(2) $\alpha\beta+\beta\gamma+\gamma\alpha=\dfrac ca=-3$
+(3) $\alpha\beta\gamma=-\dfrac da=-9$
+(4) 통분하면
+$$\dfrac1\alpha+\dfrac1\beta+\dfrac1\gamma=\dfrac{\alpha\beta+\beta\gamma+\gamma\alpha}{\alpha\beta\gamma}$$
+$$=\dfrac{-3}{-9}=\dfrac13$$`,r`합 $-\dfrac ba$, 둘씩 곱 $\dfrac ca$, 곱 $-\dfrac da$`,r`(1) $5$
+(2) $-3$
+(3) $-9$
+(4) $\dfrac13$`);
+E(505,r`합, 둘씩 곱의 합, 곱부터 구해요.`,r`$x^3-x^2+2x-1=0$ 의 세 근 $\alpha,\beta,\gamma$
+구하는 것: 세 식의 값`,r`① 근과 계수의 관계 ② 식 변형 ③ 대입`,
+r`$$\alpha+\beta+\gamma=1$$
+$$\alpha\beta+\beta\gamma+\gamma\alpha=2$$
+$$\alpha\beta\gamma=1$$
+(1) 제곱의 합
+$$\alpha^2+\beta^2+\gamma^2=(\alpha+\beta+\gamma)^2-2(\alpha\beta+\beta\gamma+\gamma\alpha)$$
+$$=1-4=-3$$
+(2) 통분
+$$\dfrac{\alpha\beta+\beta\gamma+\gamma\alpha}{\alpha\beta\gamma}=2$$
+(3) 전개
+$$(\alpha+1)(\beta+1)(\gamma+1)$$
+$$=\alpha\beta\gamma+(\alpha\beta+\beta\gamma+\gamma\alpha)+(\alpha+\beta+\gamma)+1$$
+$$=1+2+1+1=5$$`,r`세 가지 값으로 모두 나타낸다`,r`(1) $-3$
+(2) $2$
+(3) $5$`);
+// 세 수로 방정식 세우기
+const mk=(n,nums,s1,s2,s3,eq,p)=>E(n,r`합, 둘씩 곱의 합, 곱을 구해요.`,p||r`세 근 $${nums}$
+$x^3$ 의 계수 $1$
+구하는 것: 삼차방정식`,r`① 합 ② 둘씩 곱의 합 ③ 곱 ④ 식 세우기`,
+r`$x^3-(\text{합})x^2+(\text{둘씩 곱의 합})x-(\text{곱})=0$
+① 합
+$$${s1}$$
+② 둘씩 곱의 합
+$$${s2}$$
+③ 곱
+$$${s3}$$
+④ 부호에 주의해서 넣어요.
+$$\therefore\ ${eq}$$`,r`부호는 $-,\ +,\ -$`,"$"+eq+"$");
+mk(506,r`1,\ 3+\sqrt2,\ 3-\sqrt2`,r`1+(3+\sqrt2)+(3-\sqrt2)=7`,r`(3+\sqrt2)+(3+\sqrt2)(3-\sqrt2)+(3-\sqrt2)=6+7=13`,r`1\times(9-2)=7`,r`x^3-7x^2+13x-7=0`);
+mk(507,r`-3,\ 1+2i,\ 1-2i`,r`-3+(1+2i)+(1-2i)=-1`,r`(-3)(1+2i)+(-3)(1-2i)+(1+2i)(1-2i)=-6+5=-1`,r`(-3)\times5=-15`,r`x^3+x^2-x+15=0`);
+mk(508,r`1,\ 2,\ 4`,r`1+2+4=7`,r`1\cdot2+2\cdot4+4\cdot1=14`,r`1\cdot2\cdot4=8`,r`x^3-7x^2+14x-8=0`);
+mk(509,r`-2,\ 3,\ 5`,r`-2+3+5=6`,r`(-2)\cdot3+3\cdot5+5\cdot(-2)=-1`,r`(-2)\cdot3\cdot5=-30`,r`x^3-6x^2-x+30=0`);
+mk(510,r`-1,\ 2+\sqrt3,\ 2-\sqrt3`,r`-1+(2+\sqrt3)+(2-\sqrt3)=3`,r`(-1)\times4+(2+\sqrt3)(2-\sqrt3)=-4+1=-3`,r`(-1)\times1=-1`,r`x^3-3x^2-3x+1=0`);
+mk(511,r`3,\ 2i,\ -2i`,r`3+2i-2i=3`,r`3(2i-2i)+(2i)(-2i)=4`,r`3\times4=12`,r`x^3-3x^2+4x-12=0`);
+E(512,r`계수가 실수 → 켤레근도 근이에요.`,r`$x^3-ax^2+4x+b=0$ 의 두 근 $1,\ 1-i$
+$a,b$ 는 실수
+구하는 것: $a,\ b$`,r`① 켤레근 ② 합 ③ 곱`,
+r`① 계수가 실수이므로 $1+i$ 도 근
+세 근은 $1,\ 1-i,\ 1+i$
+② 합 $=-\dfrac{-a}{1}=a$
+$$a=1+(1-i)+(1+i)=3$$
+③ 곱 $=-b$
+$$1\times(1-i)(1+i)=2$$
+$$-b=2\ \Rightarrow\ b=-2$$
+$$\therefore\ a=3,\ b=-2$$`,r`**실수 계수** → 켤레근`,r`$a=3,\ b=-2$`);
+E(513,r`계수가 실수 → 켤레근을 먼저!`,r`$x^3+x^2+ax+b=0$ 의 한 근 $2+3i$
+$a,b$ 는 실수
+구하는 것: 나머지 두 근, $a,\ b$`,r`① 켤레근 ② 합으로 셋째 근 ③ $a,\ b$`,
+r`① 계수가 실수이므로 $2-3i$ 도 근
+② 셋째 근을 $\gamma$ 라 하면 합 $=-1$
+$$(2+3i)+(2-3i)+\gamma=-1$$
+$$\gamma=-5$$
+③ $(2+3i)(2-3i)=13$
+둘씩 곱의 합
+$$a=13+\gamma\times4=13-20=-7$$
+곱 $=-b$
+$$13\times(-5)=-65\ \Rightarrow\ b=65$$`,r`**실수 계수** → 켤레근`,r`(1) $2-3i,\ -5$
+(2) $a=-7,\ b=65$`);
+E(514,r`계수가 유리수 → $1-\sqrt2$ 도 근`,r`$x^3-ax+b=0$ 의 두 근 $-2,\ 1+\sqrt2$
+$a,b$ 는 유리수
+구하는 것: $a,\ b$`,r`① 켤레근 ② 둘씩 곱의 합 ③ 곱`,
+r`① 계수가 유리수이므로 $1-\sqrt2$ 도 근
+② $x$ 의 계수 $-a$ = 둘씩 곱의 합
+$$(-2)\{(1+\sqrt2)+(1-\sqrt2)\}+(1+\sqrt2)(1-\sqrt2)$$
+$$=-4-1=-5$$
+$$-a=-5\ \Rightarrow\ a=5$$
+③ 곱 $=-b$
+$$(-2)\times(-1)=2$$
+$$b=-2$$
+$$\therefore\ a=5,\ b=-2$$`,r`**유리수 계수** → 켤레근`,r`$a=5,\ b=-2$`);
+const W1=r`$x^3-1=(x-1)(x^2+x+1)=0$
+허근 $\omega$ 는 $x^2+x+1=0$ 의 근
+$$\omega^3=1,\quad\omega^2+\omega+1=0$$`;
+const W2=r`$x^3+1=(x+1)(x^2-x+1)=0$
+허근 $\omega$ 는 $x^2-x+1=0$ 의 근
+$$\omega^3=-1,\quad\omega^2-\omega+1=0$$`;
+const V1=r`켤레근 $\overline\omega$ 와
+$$\omega+\overline\omega=-1,\quad\omega\overline\omega=1$$`;
+const V2=r`켤레근 $\overline\omega$ 와
+$$\omega+\overline\omega=1,\quad\omega\overline\omega=1$$`;
+E(515,r`$\omega^3=1$ 과 $\omega^2+\omega+1=0$`,r`$x^3=1$ 의 한 허근 $\omega$
+구하는 것: 여섯 식의 값`,r`① 두 성질 ② 켤레근 ③ 차수 낮추기`,
+r`${W1}
+${V1}
+(1) $\omega^2+\omega+1=0$
+(2) $\omega+\overline\omega=-1$
+(3) $\omega\overline\omega=1$
+(4) $\omega^3=1$ 로 차수를 낮춰요.
+$$\omega^8=(\omega^3)^2\omega^2=\omega^2,\quad\omega^4=\omega$$
+$$\omega^2+\omega+1=0$$
+(5) $\omega^{20}=(\omega^3)^6\omega^2=\omega^2$
+$\omega^{10}=(\omega^3)^3\omega=\omega$
+$$\omega^2+\omega=-1$$
+(6) 통분
+$$\omega+\dfrac1\omega=\dfrac{\omega^2+1}{\omega}=\dfrac{-\omega}{\omega}=-1$$`,r`지수는 $3$ 으로 나눈 나머지만 남는다`,r`(1) $0$
+(2) $-1$
+(3) $1$
+(4) $0$
+(5) $-1$
+(6) $-1$`);
+const om=(n,p,w,body,ans,k)=>E(n,w==1?r`$\omega^3=1$ 과 $\omega^2+\omega+1=0$`:r`$\omega^3=-1$ 과 $\omega^2-\omega+1=0$`,p,r`① 두 성질 ② 식 바꾸기 ③ 값`,
+(w==1?W1:W2)+"\n"+body,k||r`$\omega$ 의 두 가지 성질로 차수를 낮춘다`,ans);
+om(516,r`$x^3=-1$ 의 한 허근 $\omega$
+구하는 것: $\omega^2-\omega$`,2,r`$\omega^2-\omega+1=0$ 에서 $1$ 을 넘기면
+$$\therefore\ \omega^2-\omega=-1$$`,r`$-1$`);
+om(517,r`$x^3=-1$ 의 한 허근 $\omega$
+구하는 것: $\omega^5-\omega^4+\omega^3$`,2,r`공통인수 $\omega^3$ 으로 묶어요.
+$$\omega^3(\omega^2-\omega+1)$$
+괄호 안이 $0$ 이므로
+$$\therefore\ 0$$`,r`$0$`);
+om(518,r`$x^3=-1$ 의 한 허근 $\omega$
+구하는 것: $\omega+\dfrac1\omega$`,2,r`통분해요.
+$$\omega+\dfrac1\omega=\dfrac{\omega^2+1}{\omega}$$
+$\omega^2-\omega+1=0$ 에서 $\omega^2+1=\omega$
+$$\therefore\ \dfrac{\omega}{\omega}=1$$`,r`$1$`);
+om(519,r`$x^3=-1$ 의 한 허근 $\omega$
+구하는 것: $\omega+\overline\omega-\omega\overline\omega$`,2,r`${V2}
+$$\therefore\ 1-1=0$$`,r`$0$`,r`$\omega,\ \overline\omega$ 는 $x^2-x+1=0$ 의 두 근`);
+E(520,r`$\alpha^2+\beta^2+\gamma^2$ 은 합과 둘씩 곱의 합으로`,r`$x^3+2x^2-5x+3=0$ 의 세 근 $\alpha,\beta,\gamma$
+구하는 것: $\alpha^2+\beta^2+\gamma^2$`,r`① 근과 계수 ② 곱셈공식 ③ 대입`,
+r`① 
+$$\alpha+\beta+\gamma=-2$$
+$$\alpha\beta+\beta\gamma+\gamma\alpha=-5$$
+② 
+$$\alpha^2+\beta^2+\gamma^2=(\alpha+\beta+\gamma)^2-2(\alpha\beta+\beta\gamma+\gamma\alpha)$$
+③
+$$=(-2)^2-2(-5)$$
+$$\therefore\ 14$$`,r`$(a+b+c)^2=a^2+b^2+c^2+2(ab+bc+ca)$`,r`④ $14$`);
+E(521,r`좌변을 $(x-\alpha)(x-\beta)(x-\gamma)$ 로 놓아요.`,r`$x^3+3x-5=0$ 의 세 근 $\alpha,\beta,\gamma$
+구하는 것: $(1-\alpha)(1-\beta)(1-\gamma)$`,r`① 인수 꼴로 쓰기 ② $x=1$ 대입`,
+r`① 세 근이 $\alpha,\beta,\gamma$ 이므로
+$$x^3+3x-5=(x-\alpha)(x-\beta)(x-\gamma)$$
+② 양변에 $x=1$ 대입
+$$1+3-5=(1-\alpha)(1-\beta)(1-\gamma)$$
+$$\therefore\ -1$$`,r`전개하지 말고 대입`,r`$-1$`);
+E(522,r`통분해요.`,r`$x^3-x^2+4x-6=0$ 의 세 근 $\alpha,\beta,\gamma$
+구하는 것: $\dfrac3\alpha+\dfrac3\beta+\dfrac3\gamma$`,r`① 근과 계수 ② 통분 ③ 대입`,
+r`① 
+$$\alpha\beta+\beta\gamma+\gamma\alpha=4,\quad\alpha\beta\gamma=6$$
+② $3$ 으로 묶고 통분
+$$3\left(\dfrac1\alpha+\dfrac1\beta+\dfrac1\gamma\right)=\dfrac{3(\alpha\beta+\beta\gamma+\gamma\alpha)}{\alpha\beta\gamma}$$
+③
+$$=\dfrac{3\times4}{6}=2$$`,r`역수의 합 = 둘씩 곱의 합 ÷ 곱`,r`$2$`);
+const rec=(n,p,sumv,prodv,eq,ans,hint)=>E(n,r`통분하면 분자가 $\alpha+\beta+\gamma$`,p,r`① 통분 ② 근과 계수 ③ $a$ 구하기`,
+r`① 분모를 $\alpha\beta\gamma$ 로 통분
+$$\dfrac1{\alpha\beta}+\dfrac1{\beta\gamma}+\dfrac1{\gamma\alpha}=\dfrac{\gamma+\alpha+\beta}{\alpha\beta\gamma}$$
+② 
+$$\alpha+\beta+\gamma=${sumv},\quad\alpha\beta\gamma=${prodv}$$
+③ 
+$$${eq}$$
+$$\therefore\ a=${ans}$$`,r`$\gamma,\ \alpha,\ \beta$ 를 곱해 분모를 같게`,"$a="+ans+"$");
+rec(523,r`$x^3-ax^2+8x+5=0$ 의 세 근 $\alpha,\beta,\gamma$
+$\dfrac1{\alpha\beta}+\dfrac1{\beta\gamma}+\dfrac1{\gamma\alpha}=2$
+구하는 것: $a$`,"a","-5",r`\dfrac{a}{-5}=2`,"-10");
+E(524,r`$\alpha+\beta=(\text{합})-\gamma$ 로 바꿔요.`,r`$x^3+2x^2+x+4=0$ 의 세 근 $\alpha,\beta,\gamma$
+구하는 것: $(\alpha+\beta)(\beta+\gamma)(\gamma+\alpha)$`,r`① 합 ② 식 바꾸기 ③ 대입`,
+r`① $\alpha+\beta+\gamma=-2$
+② 
+$$\alpha+\beta=-2-\gamma$$
+$$\beta+\gamma=-2-\alpha$$
+$$\gamma+\alpha=-2-\beta$$
+③ 구하는 식은
+$$(-2-\alpha)(-2-\beta)(-2-\gamma)$$
+$f(x)=(x-\alpha)(x-\beta)(x-\gamma)$ 의 $x=-2$ 값이에요.
+$$f(-2)=-8+8-2+4$$
+$$\therefore\ 2$$`,r`두 근의 합 = 전체 합 $-$ 나머지 근`,r`$2$`);
+rec(525,r`$x^3+ax^2-5x+3=0$ 의 세 근 $\alpha,\beta,\gamma$
+$\dfrac1{\alpha\beta}+\dfrac1{\beta\gamma}+\dfrac1{\gamma\alpha}=\dfrac23$
+구하는 것: $a$`,"-a","-3",r`\dfrac{-a}{-3}=\dfrac23`,"2");
+// 새 근으로 방정식
+const nw=(n,h,p,base,sum,two,prod,eq,a)=>E(n,h,p,r`① 원래 근과 계수 ② 새 근의 합·둘씩 곱·곱 ③ 식 세우기`,
+r`① 원래 방정식에서
+$$${base}$$
+② 새 근의 합
+$$${sum}$$
+둘씩 곱의 합
+$$${two}$$
+곱
+$$${prod}$$
+③ $x^3-(\text{합})x^2+(\text{둘씩})x-(\text{곱})=0$
+$$\therefore\ ${eq}$$`,r`새 근의 세 가지 값만 구하면 된다`,a||"$"+eq+"$");
+nw(526,r`역수의 합과 곱을 통분해 구해요.`,r`$x^3-3x^2+2x+1=0$ 의 세 근 $\alpha,\beta,\gamma$
+구하는 것: $\dfrac1\alpha,\ \dfrac1\beta,\ \dfrac1\gamma$ 이 근인 방정식`,r`\alpha+\beta+\gamma=3,\ \alpha\beta+\beta\gamma+\gamma\alpha=2,\ \alpha\beta\gamma=-1`,r`\dfrac{\alpha\beta+\beta\gamma+\gamma\alpha}{\alpha\beta\gamma}=-2`,r`\dfrac{\alpha+\beta+\gamma}{\alpha\beta\gamma}=-3`,r`\dfrac1{\alpha\beta\gamma}=-1`,r`x^3+2x^2-3x+1=0`,r`④ $x^3+2x^2-3x+1=0$`);
+nw(527,r`새 근은 원래 근에 $1$ 씩 더한 것`,r`$x^3-2x+1=0$ 의 세 근 $\alpha,\beta,\gamma$
+구하는 것: $\alpha+1,\ \beta+1,\ \gamma+1$ 이 근인 방정식`,r`\alpha+\beta+\gamma=0,\ \alpha\beta+\beta\gamma+\gamma\alpha=-2,\ \alpha\beta\gamma=-1`,r`(\alpha+\beta+\gamma)+3=3`,r`(\alpha\beta+\beta\gamma+\gamma\alpha)+2(\alpha+\beta+\gamma)+3=1`,r`\alpha\beta\gamma+(\alpha\beta+\beta\gamma+\gamma\alpha)+(\alpha+\beta+\gamma)+1=-2`,r`x^3-3x^2+x+2=0`);
+nw(528,r`$\alpha\beta\cdot\beta\gamma\cdot\gamma\alpha=(\alpha\beta\gamma)^2$`,r`$2x^3-5x^2+4x+4=0$ 의 세 근 $\alpha,\beta,\gamma$
+구하는 것: $\alpha\beta,\ \beta\gamma,\ \gamma\alpha$ 가 근인 방정식`,r`\alpha+\beta+\gamma=\dfrac52,\ \alpha\beta+\beta\gamma+\gamma\alpha=2,\ \alpha\beta\gamma=-2`,r`\alpha\beta+\beta\gamma+\gamma\alpha=2`,r`\alpha\beta\gamma(\alpha+\beta+\gamma)=-2\times\dfrac52=-5`,r`(\alpha\beta\gamma)^2=4`,r`x^3-2x^2-5x-4=0`);
+nw(529,r`역수의 합과 곱을 통분해 구해요.`,r`$x^3-2x^2-x+1=0$ 의 세 근 $\alpha,\beta,\gamma$
+구하는 것: $\dfrac1\alpha,\ \dfrac1\beta,\ \dfrac1\gamma$ 이 근인 방정식`,r`\alpha+\beta+\gamma=2,\ \alpha\beta+\beta\gamma+\gamma\alpha=-1,\ \alpha\beta\gamma=-1`,r`\dfrac{\alpha\beta+\beta\gamma+\gamma\alpha}{\alpha\beta\gamma}=1`,r`\dfrac{\alpha+\beta+\gamma}{\alpha\beta\gamma}=-2`,r`\dfrac1{\alpha\beta\gamma}=-1`,r`x^3-x^2-2x+1=0`);
+E(530,r`유리수 계수 → $1+\sqrt2$ 도 근`,r`$x^3+ax^2+bx+2=0$ 의 한 근 $1-\sqrt2$
+$a,b$ 는 유리수
+구하는 것: $ab$`,r`① 켤레근 ② 곱으로 셋째 근 ③ $a,\ b$`,
+r`① $1+\sqrt2$ 도 근
+$$(1-\sqrt2)(1+\sqrt2)=-1$$
+② 셋째 근 $\gamma$, 세 근의 곱 $=-2$
+$$(-1)\times\gamma=-2\ \Rightarrow\ \gamma=2$$
+③ 합 $=-a$
+$$2+2=4\ \Rightarrow\ a=-4$$
+둘씩 곱의 합 $=b$
+$$-1+2\times2=3\ \Rightarrow\ b=3$$
+$$\therefore\ ab=-12$$`,r`**유리수 계수** → 켤레근`,r`$-12$`);
+E(531,r`계수가 실수 → $2-i$ 도 근`,r`삼차식 $P(x)$: 실수 계수, $x^3$ 의 계수 $1$
+$P(x)=0$ 의 두 근 $-1,\ 2+i$
+구하는 것: $P(1)$`,r`① 켤레근 ② $P(x)$ 만들기 ③ 대입`,
+r`① 세 근은 $-1,\ 2+i,\ 2-i$
+② $2\pm i$ : 합 $4$, 곱 $5$
+$$P(x)=(x+1)(x^2-4x+5)$$
+③
+$$P(1)=2\times2$$
+$$\therefore\ 4$$`,r`**실수 계수** → 켤레근`,r`① $4$`);
+E(532,r`켤레근 두 개가 더 있어요.`,r`$x^4+ax^3+bx^2+cx+d=0$ 의 두 근 $i,\ 1-i$
+$a,b,c,d$ 는 실수
+구하는 것: $a+b+c+d$`,r`① 켤레근 ② 곱으로 식 만들기 ③ 계수`,
+r`① $-i,\ 1+i$ 도 근
+② $\pm i$ 를 두 근으로: $x^2+1$
+$1\pm i$ 를 두 근으로: $x^2-2x+2$
+$$(x^2+1)(x^2-2x+2)$$
+③ 전개하면
+$$x^4-2x^3+3x^2-2x+2$$
+$$\therefore\ -2+3-2+2=1$$`,r`**실수 계수** → 켤레근`,r`④ $1$`,r`식에 $x=1$ 을 넣은 값에서 $1$ 을 빼도 돼요.`);
+E(533,r`유리수 계수 → $1-\sqrt2$ 도 근`,r`$x^3+ax^2+bx-3=0$ 의 한 근 $1+\sqrt2$
+$a,b$ 는 유리수
+구하는 것: $a+b$`,r`① 켤레근 ② 곱으로 셋째 근 ③ $a,\ b$`,
+r`① $1-\sqrt2$ 도 근
+$$(1+\sqrt2)(1-\sqrt2)=-1$$
+② 세 근의 곱 $=3$
+$$(-1)\gamma=3\ \Rightarrow\ \gamma=-3$$
+③ 합 $=-a$
+$$2-3=-1\ \Rightarrow\ a=1$$
+둘씩 곱의 합 $=b$
+$$-1+(-3)\times2=-7$$
+$$\therefore\ a+b=-6$$`,r`**유리수 계수** → 켤레근`,r`③ $-6$`);
+om(534,r`$x^3=1$ 의 한 허근 $\omega$
+구하는 것: $\dfrac{\omega^{10}+1}{\omega^2}$`,1,r`$\omega^{10}=(\omega^3)^3\omega=\omega$
+$$\dfrac{\omega+1}{\omega^2}$$
+$\omega^2+\omega+1=0$ 에서 $\omega+1=-\omega^2$
+$$\therefore\ \dfrac{-\omega^2}{\omega^2}=-1$$`,r`$-1$`);
+om(535,r`$x^3=1$ 의 한 허근 $\omega$
+ㄱ. $\omega^2+\omega+1=0$
+ㄴ. $\omega+\overline\omega=1$
+ㄷ. $\omega\overline\omega=-1$
+ㄹ. $\omega^2=\overline\omega$
+구하는 것: 옳은 것`,1,r`${V1}
+ㄱ. 참
+ㄴ. $-1$ 이므로 거짓
+ㄷ. $1$ 이므로 거짓
+ㄹ. $\omega^3=1$ 에서 $\omega^2=\dfrac1\omega$
+$\omega\overline\omega=1$ 에서 $\overline\omega=\dfrac1\omega$
+→ 참
+$$\therefore\ \text{ㄱ, ㄹ}$$`,r`③ ㄱ, ㄹ`);
+om(536,r`$x^3=-1$ 의 한 허근 $\omega$
+구하는 것: $\dfrac{\omega^2}{1-\omega}+\dfrac{\omega}{1+\omega^2}$`,2,r`$\omega^2-\omega+1=0$ 에서
+$$1-\omega=-\omega^2$$
+$$1+\omega^2=\omega$$
+분모에 넣으면
+$$\dfrac{\omega^2}{-\omega^2}+\dfrac{\omega}{\omega}$$
+$$\therefore\ -1+1=0$$`,r`③ $0$`);
+om(537,r`$x^3+1=0$ 의 한 허근 $\omega$
+구하는 것: $(2\omega+1)(2\overline\omega+1)$`,2,r`${V2}
+전개하면
+$$4\omega\overline\omega+2(\omega+\overline\omega)+1$$
+$$\therefore\ 4+2+1=7$$`,r`③ $7$`,r`켤레근은 합과 곱으로`);
+om(538,r`$x^3=1$ 의 한 허근 $\omega$
+ㄱ. $1+\omega+\omega^2+\cdots+\omega^{100}=\omega+1$
+ㄴ. $(1+\omega)(1+\omega^2)(1+\omega^3)(1+\omega^4)(1+\omega^5)=2\omega$
+ㄷ. $\dfrac1{1-\omega}+\dfrac1{1-\overline\omega}=1$
+ㄹ. $\dfrac{\omega^2}{1+\omega}+\dfrac{\overline\omega}{1+\overline\omega^2}=0$
+구하는 것: 옳은 것`,1,r`${V1}
+ㄱ. 세 개씩 묶으면 $1+\omega+\omega^2=0$
+항은 $101$개 $=3\times33+2$
+남는 두 항 $\omega^{99}+\omega^{100}=1+\omega$
+→ 참
+ㄴ. $(1+\omega)(1+\omega^2)=1+\omega+\omega^2+\omega^3=1$
+$1+\omega^3=2$
+$1+\omega^4=1+\omega$
+$1+\omega^5=1+\omega^2$
+곱은 $1\times2\times1=2$
+→ 거짓
+ㄷ. 통분하면
+$$\dfrac{2-(\omega+\overline\omega)}{1-(\omega+\overline\omega)+\omega\overline\omega}=\dfrac33=1$$
+→ 참
+ㄹ. $1+\omega=-\omega^2$, $1+\overline\omega^2=-\overline\omega$
+$$(-1)+(-1)=-2$$
+→ 거짓
+$$\therefore\ \text{ㄱ, ㄷ}$$`,r`② ㄱ, ㄷ`);
+om(539,r`$x^3+1=0$ 의 한 허근 $w$
+구하는 것: $\dfrac{(w-1)(\overline w-1)}{(3w+1)(3\overline w+1)}$`,2,r`여기서는 $\omega$ 를 $w$ 로 써요.
+$$w+\overline w=1,\quad w\overline w=1$$
+(분자) $w\overline w-(w+\overline w)+1=1$
+(분모) $9w\overline w+3(w+\overline w)+1=13$
+$$\therefore\ \dfrac1{13}$$`,r`④ $\dfrac1{13}$`,r`분자·분모를 각각 전개`);
+// 인수분해되는 연립방정식
+const sys=(n,a,b,fac,cases,sol,ans,p,a2,c)=>E(n,r`인수분해되는 식부터 인수분해해요.`,p||r`$${a}$
+$${b}$
+구하는 것: 해`,r`① 인수분해 ② 두 경우를 각각 대입 ③ 정리`,
+r`① 
+$$${fac}$$
+② 경우를 나눠 다른 식에 대입해요.
+${cases}
+③ 
+${sol}`,r`$0$ 이 되는 식을 인수분해 → 대입`,a2||ans,c);
+sys(540,r`x^2+xy-2y^2=0`,r`2x^2+y^2=9`,r`(x+2y)(x-y)=0`,
+r`(i) $x=y$ 일 때
+$$2y^2+y^2=9\ \Rightarrow\ y^2=3$$
+$$y=\pm\sqrt3,\quad x=\pm\sqrt3$$
+(ii) $x=-2y$ 일 때
+$$8y^2+y^2=9\ \Rightarrow\ y^2=1$$
+$$y=\pm1,\quad x=\mp2$$`,
+r`$x=\sqrt3,\ y=\sqrt3$
+$x=-\sqrt3,\ y=-\sqrt3$
+$x=2,\ y=-1$
+$x=-2,\ y=1$`,r`$(\sqrt3,\,\sqrt3),\ (-\sqrt3,\,-\sqrt3),\ (2,\,-1),\ (-2,\,1)$`);
+sys(541,r`x^2-xy=18`,r`x^2-2xy-3y^2=0`,r`(x-3y)(x+y)=0`,
+r`(i) $x=3y$ 일 때
+$$9y^2-3y^2=18\ \Rightarrow\ y^2=3$$
+$$y=\pm\sqrt3,\quad x=\pm3\sqrt3$$
+(ii) $x=-y$ 일 때
+$$y^2+y^2=18\ \Rightarrow\ y^2=9$$
+$$y=\pm3,\quad x=\mp3$$`,
+r`$x=3\sqrt3,\ y=\sqrt3$
+$x=-3\sqrt3,\ y=-\sqrt3$
+$x=-3,\ y=3$
+$x=3,\ y=-3$`,r`$(3\sqrt3,\,\sqrt3),\ (-3\sqrt3,\,-\sqrt3),\ (-3,\,3),\ (3,\,-3)$`);
+// 일차 + 이차: 대입
+const lin=(n,l,q,subst,quad,fac,pairs,ans)=>E(n,r`일차식을 한 문자에 대해 정리해 대입해요.`,r`$${l}$
+$${q}$
+구하는 것: 해`,r`① 일차식 정리 ② 이차식에 대입 ③ 나머지 문자`,
+r`① 
+$$${subst}$$
+② 이차식에 대입
+$$${quad}$$
+$$${fac}$$
+③ 일차식에 넣어 짝을 찾아요.
+${pairs}`,r`한 문자로 정리`,ans);
+lin(542,r`x+y=1`,r`x^2+y^2=5`,r`y=1-x`,r`x^2+(1-x)^2=5\ \Rightarrow\ 2x^2-2x-4=0`,r`(x-2)(x+1)=0`,r`$x=2$ 이면 $y=-1$
+$x=-1$ 이면 $y=2$`,r`$(2,\,-1),\ (-1,\,2)$`);
+lin(543,r`x-y=2`,r`x^2+y^2=10`,r`x=y+2`,r`(y+2)^2+y^2=10\ \Rightarrow\ 2y^2+4y-6=0`,r`(y+3)(y-1)=0`,r`$y=1$ 이면 $x=3$
+$y=-3$ 이면 $x=-1$`,r`$(3,\,1),\ (-1,\,-3)$`);
+lin(544,r`x-y=6`,r`x^2+xy+y^2=12`,r`x=y+6`,r`(y+6)^2+(y+6)y+y^2=12\ \Rightarrow\ 3y^2+18y+24=0`,r`(y+2)(y+4)=0`,r`$y=-2$ 이면 $x=4$
+$y=-4$ 이면 $x=2$`,r`$(4,\,-2),\ (2,\,-4)$`);
+// 합과 곱
+const sp=(n,l1,l2,pre,u,v,fac,pairs,ans)=>E(n,r`$x,\ y$ 를 두 근으로 하는 이차방정식을 만들어요.`,r`$${l1}$
+$${l2}$
+구하는 것: 해`,r`① 합·곱 ② $t$ 의 이차방정식 ③ 순서쌍`,
+r`① ${pre}
+$$x+y=${u},\quad xy=${v}$$
+② $x,\ y$ 는 $t^2-(\text{합})t+(\text{곱})=0$ 의 두 근
+$$${fac}$$
+③ 순서를 바꾼 것도 해예요.
+${pairs}`,r`합과 곱 → 이차방정식의 두 근`,ans);
+sp(545,r`x+y=4`,r`xy=-12`,r`합과 곱이 주어졌어요.`,"4","-12",r`t^2-4t-12=(t-6)(t+2)=0`,r`$x=6,\ y=-2$
+$x=-2,\ y=6$`,r`$(6,\,-2),\ (-2,\,6)$`);
+sp(546,r`x+y=2`,r`xy=-8`,r`합과 곱이 주어졌어요.`,"2","-8",r`t^2-2t-8=(t-4)(t+2)=0`,r`$x=4,\ y=-2$
+$x=-2,\ y=4$`,r`$(4,\,-2),\ (-2,\,4)$`);
+sp(547,r`x+y=4`,r`x^2+xy+y^2=13`,r`$x^2+xy+y^2=(x+y)^2-xy$
+$$16-xy=13\ \Rightarrow\ xy=3$$`,"4","3",r`t^2-4t+3=(t-1)(t-3)=0`,r`$x=1,\ y=3$
+$x=3,\ y=1$`,r`$(1,\,3),\ (3,\,1)$`);
+E(548,r`일차식을 이차식에 대입해요.`,r`$x-y=1$
+$(x-1)^2+y^2=8$
+해 $x=\alpha,\ y=\beta$ ($\alpha>0,\ \beta>0$)
+구하는 것: $\alpha+\beta$`,r`① $x=y+1$ ② 대입 ③ 양수 고르기`,
+r`① $x=y+1$ 이므로 $x-1=y$
+② 
+$$y^2+y^2=8\ \Rightarrow\ y^2=4$$
+③ $\beta>0$ 이므로 $y=2$, $x=3$
+$$\therefore\ \alpha+\beta=5$$`,r`$x-1=y$ 처럼 통째로 바꾸면 간단`,r`③ $5$`,r`$y=-2$ 는 조건에 안 맞아 버려요.`);
+E(549,r`$y=x+2$ 를 대입해요.`,r`$x-y=-2$
+$x^2-xy+2y^2=4$
+구하는 것: $|x|+|y|$`,r`① 일차식 정리 ② 대입 ③ 두 해 모두 계산`,
+r`① $y=x+2$
+② 
+$$x^2-x(x+2)+2(x+2)^2=4$$
+$$2x^2+6x+4=0$$
+$$(x+1)(x+2)=0$$
+③ $x=-1$ 이면 $y=1$
+$$|x|+|y|=2$$
+$x=-2$ 이면 $y=0$
+$$|x|+|y|=2$$
+$$\therefore\ 2$$`,r`두 해에서 값이 같은지 확인`,r`$2$`);
+E(550,r`$y=2x-3$ 을 대입해요.`,r`$2x-y=3$
+$3x^2+y^2=4$
+$x,y$ 가 모두 **정수**인 해 $x=a,\ y=b$
+구하는 것: $a^2+b^2$`,r`① 일차식 정리 ② 대입 ③ 정수 고르기`,
+r`① $y=2x-3$
+② 
+$$3x^2+(2x-3)^2=4$$
+$$7x^2-12x+5=0$$
+$$(x-1)(7x-5)=0$$
+③ 정수는 $x=1$, 이때 $y=-1$
+$$\therefore\ a^2+b^2=2$$`,r`한 문자로 정리`,r`② $2$`,r`$x=\dfrac57$ 은 정수가 아니라 버려요.`);
+E(551,r`$x=2y+1$ 을 대입해요.`,r`$x-2y=1$
+$x^2+y^2=10$
+$x,y$ 가 모두 **정수**인 해 $x=a,\ y=b$
+구하는 것: $ab$`,r`① 일차식 정리 ② 대입 ③ 정수 고르기`,
+r`① $x=2y+1$
+② 
+$$(2y+1)^2+y^2=10$$
+$$5y^2+4y-9=0$$
+$$(y-1)(5y+9)=0$$
+③ 정수는 $y=1$, 이때 $x=3$
+$$\therefore\ ab=3$$`,r`한 문자로 정리`,r`$3$`,r`$y=-\dfrac95$ 는 정수가 아니라 버려요.`);
+E(552,r`$a,b$ 가 없는 두 식을 먼저 풀어요.`,r`$\{x+y=2,\ x^2+ay^2=7\}$
+$\{3x-by=1,\ x^2-4y^2=-3\}$
+두 연립방정식의 공통인 해가 존재
+구하는 것: 자연수 $a,\ b$`,r`① 미지수 없는 식끼리 연립 ② 대입 ③ 자연수 확인`,
+r`① $x+y=2$ 와 $x^2-4y^2=-3$
+$y=2-x$ 대입
+$$x^2-4(2-x)^2=-3$$
+$$3x^2-16x+13=0$$
+$$(x-1)(3x-13)=0$$
+② (i) $x=1,\ y=1$
+$$1+a=7\ \Rightarrow\ a=6$$
+$$3-b=1\ \Rightarrow\ b=2$$
+(ii) $x=\dfrac{13}3,\ y=-\dfrac73$
+$x^2>7$ 이라 $a$ 가 음수 → 자연수 아님
+③
+$$\therefore\ a=6,\ b=2$$`,r`공통해는 계수를 아는 식끼리 먼저`,r`$a=6,\ b=2$`);
+E(553,r`$a,b$ 가 없는 두 식을 먼저 풀어요.`,r`$\{x-y=-1,\ x^2+ay^2=9\}$
+$\{2x+by=8,\ x^2-3y^2=-11\}$
+공통인 해가 존재
+구하는 것: $a^2+b^2$ ($a,b$ 는 자연수)`,r`① 미지수 없는 식끼리 연립 ② 대입 ③ 자연수 확인`,
+r`① $y=x+1$ 을 대입
+$$x^2-3(x+1)^2=-11$$
+$$x^2+3x-4=0$$
+$$(x+4)(x-1)=0$$
+② (i) $x=1,\ y=2$
+$$1+4a=9\ \Rightarrow\ a=2$$
+$$2+2b=8\ \Rightarrow\ b=3$$
+(ii) $x=-4,\ y=-3$
+$$16+9a=9$$
+→ $a$ 가 음수라 안 돼요.
+③
+$$\therefore\ a^2+b^2=4+9=13$$`,r`공통해는 계수를 아는 식끼리 먼저`,r`$13$`);
+const abx=(n,p,fac,c1,c2,fin,ans)=>E(n,r`$0$ 인 식을 인수분해해 두 경우로 나눠요.`,p,r`① 인수분해 ② 두 경우 대입 ③ 조건에 맞는 값`,
+r`① 
+$$${fac}$$
+② ${c1}
+${c2}
+③ 
+$$\therefore\ ${fin}$$`,r`경우를 모두 구한 뒤 비교`,ans);
+abx(554,r`$x^2-4y^2=0$
+$x^2+xy+y^2=63$
+해 $x=a,\ y=b$
+구하는 것: $a+b$ 의 최댓값`,r`(x-2y)(x+2y)=0`,r`(i) $x=2y$ 일 때
+$$4y^2+2y^2+y^2=63\ \Rightarrow\ y^2=9$$
+$$a+b=\pm9$$`,r`(ii) $x=-2y$ 일 때
+$$4y^2-2y^2+y^2=63\ \Rightarrow\ y^2=21$$
+$$a+b=\mp\sqrt{21}$$`,r`(\text{최댓값})=9`,r`$9$`);
+abx(555,r`$x^2-y^2=0$
+$x^2+xy+2y^2=4$
+해 $x=\alpha,\ y=\beta$
+구하는 것: $\alpha+\beta$ 의 최솟값`,r`(x-y)(x+y)=0`,r`(i) $x=y$ 일 때
+$$4y^2=4\ \Rightarrow\ y=\pm1$$
+$$\alpha+\beta=\pm2$$`,r`(ii) $x=-y$ 일 때
+$$2y^2=4\ \Rightarrow\ y=\pm\sqrt2$$
+$$\alpha+\beta=0$$`,r`(\text{최솟값})=-2`,r`$-2$`);
+sys(556,r`4x^2-y^2=0`,r`2x^2-xy+y^2=16`,r`(2x-y)(2x+y)=0`,
+r`(i) $y=2x$ 일 때
+$$2x^2-2x^2+4x^2=16\ \Rightarrow\ x=\pm2$$
+$$y=\pm4$$
+(ii) $y=-2x$ 일 때
+$$2x^2+2x^2+4x^2=16\ \Rightarrow\ x=\pm\sqrt2$$
+$$y=\mp2\sqrt2$$`,
+r`$(2,\,4)$
+$(-2,\,-4)$
+$(\sqrt2,\,-2\sqrt2)$
+$(-\sqrt2,\,2\sqrt2)$`,r`$(2,\,4),\ (-2,\,-4),\ (\sqrt2,\,-2\sqrt2),\ (-\sqrt2,\,2\sqrt2)$`);
+abx(557,r`$x^2+xy-2y^2=0$
+$x^2+xy+y^2=3$
+해 $x=\alpha,\ y=\beta$
+구하는 것: $\alpha\beta$ 의 값 모두`,r`(x-y)(x+2y)=0`,r`(i) $x=y$ 일 때
+$$3y^2=3\ \Rightarrow\ y=\pm1$$
+$$\alpha\beta=1$$`,r`(ii) $x=-2y$ 일 때
+$$4y^2-2y^2+y^2=3\ \Rightarrow\ y=\pm1$$
+$$x=\mp2,\quad\alpha\beta=-2$$`,r`\alpha\beta=1\ \text{또는}\ -2`,r`$1,\ -2$`);
+E(558,r`두 경우의 해를 모두 구해 보기와 비교해요.`,r`$x^2-y^2=0$
+$x^2-xy+2y^2=8$
+구하는 것: 해가 **아닌** 것`,r`① 인수분해 ② 두 경우 ③ 보기 비교`,
+r`① $(x-y)(x+y)=0$
+② (i) $x=y$ 일 때
+$$2y^2=8\ \Rightarrow\ y=\pm2$$
+$(2,\,2),\ (-2,\,-2)$
+(ii) $x=-y$ 일 때
+$$4y^2=8\ \Rightarrow\ y=\pm\sqrt2$$
+$(-\sqrt2,\,\sqrt2),\ (\sqrt2,\,-\sqrt2)$
+③ ⑤는 $x=\sqrt2\,i,\ y=-\sqrt2\,i$
+대입하면 좌변이 $-8$ 이라 해가 아니에요.
+$$\therefore\ ⑤$$`,r`보기 값은 대입해서 확인`,r`⑤`);
+abx(559,r`$3x^2-4xy+y^2=0$
+$x^2+y^2=10$
+$x,y$ 는 **정수**
+구하는 것: $xy$`,r`(3x-y)(x-y)=0`,r`(i) $y=3x$ 일 때
+$$10x^2=10\ \Rightarrow\ x=\pm1,\ y=\pm3$$`,r`(ii) $y=x$ 일 때
+$$2x^2=10\ \Rightarrow\ x=\pm\sqrt5$$
+→ 정수가 아니에요.`,r`xy=3`,r`$3$`);
+E(560,r`$(x+y)^2=x^2+y^2+2xy$`,r`$x^2+y^2=34$
+$xy=15$
+구하는 것: 순서쌍 $(x,\,y)$`,r`① $x+y$ ② 두 경우의 이차방정식 ③ 순서쌍`,
+r`① 
+$$(x+y)^2=34+2\times15=64$$
+$$x+y=\pm8$$
+② (i) $x+y=8,\ xy=15$
+$$t^2-8t+15=0\ \Rightarrow\ t=3,\ 5$$
+(ii) $x+y=-8,\ xy=15$
+$$t^2+8t+15=0\ \Rightarrow\ t=-3,\ -5$$
+③
+$(3,\,5),\ (5,\,3),\ (-3,\,-5),\ (-5,\,-3)$`,r`대칭식은 합 $u$, 곱 $v$`,r`$(3,\,5),\ (5,\,3),\ (-3,\,-5),\ (-5,\,-3)$`,r`$x+y=-8$ 경우를 빠뜨리지 마세요.`);
+// 대칭식: u=x+y, v=xy
+const uv=(n,p,change,eq,fac,cases,fin,ans,k)=>E(n,r`$x+y=u,\ xy=v$ 로 놓아요.`,p,r`① $u,\ v$ 로 바꾸기 ② $u,\ v$ 구하기 ③ $x,\ y$`,
+r`① $x+y=u,\ xy=v$
+${change}
+② 
+$$${eq}$$
+$$${fac}$$
+③ $x,\ y$ 는 $t^2-ut+v=0$ 의 두 근
+${cases}
+$$\therefore\ ${fin}$$`,k||r`대칭식은 합과 곱으로`,ans);
+uv(561,r`$x+y-xy=-1$
+$x^2-2xy+y^2=1$
+구하는 것: $x^2-y^2$ 의 최댓값`,r`$$u-v=-1\ \Rightarrow\ v=u+1$$
+$$(x-y)^2=u^2-4v=1$$`,r`u^2-4(u+1)=1\ \Rightarrow\ u^2-4u-5=0`,r`(u-5)(u+1)=0`,r`(i) $u=5,\ v=6$ : $(2,\,3),\ (3,\,2)$
+(ii) $u=-1,\ v=0$ : $(0,\,-1),\ (-1,\,0)$
+$x^2-y^2$ 의 값
+$$-5,\ 5,\ -1,\ 1$$`,r`(\text{최댓값})=5`,r`⑤ $5$`);
+uv(562,r`$x^2+y^2+x+y=2$
+$x^2+xy+y^2=1$
+구하는 것: $2x+y$ 의 최솟값`,r`$$u^2-2v+u=2$$
+$$u^2-v=1\ \Rightarrow\ v=u^2-1$$`,r`u^2-2(u^2-1)+u=2\ \Rightarrow\ u^2-u=0`,r`u(u-1)=0`,r`(i) $u=0,\ v=-1$ : $(1,\,-1),\ (-1,\,1)$
+(ii) $u=1,\ v=0$ : $(0,\,1),\ (1,\,0)$
+$2x+y$ 의 값
+$$1,\ -1,\ 1,\ 2$$`,r`(\text{최솟값})=-1`,r`③ $-1$`);
+uv(563,r`$x+y-xy=1$
+$x^2+xy+y^2=7$
+구하는 것: 순서쌍 $(x,\,y)$`,r`$$u-v=1\ \Rightarrow\ v=u-1$$
+$$u^2-v=7$$`,r`u^2-(u-1)=7\ \Rightarrow\ u^2-u-6=0`,r`(u-3)(u+2)=0`,r`(i) $u=3,\ v=2$
+$$t^2-3t+2=0\ \Rightarrow\ t=1,\ 2$$
+(ii) $u=-2,\ v=-3$
+$$t^2+2t-3=0\ \Rightarrow\ t=1,\ -3$$`,r`(1,\,2),\ (2,\,1),\ (1,\,-3),\ (-3,\,1)`,r`$(1,\,2),\ (2,\,1),\ (1,\,-3),\ (-3,\,1)$`);
+const one=(n,q,l,subst,quad,dis,fin,a)=>E(n,r`대입해서 만든 이차방정식이 **중근**`,r`$${q}$
+$${l}$
+해가 오직 한 쌍
+구하는 것: $k$ 값의 곱`,r`① 대입 ② 판별식 $=0$ ③ 곱`,
+r`① $$${subst}$$
+$$${quad}$$
+② 해가 한 쌍 → 중근
+$$${dis}$$
+③ 
+$$\therefore\ ${fin}$$`,r`해가 한 쌍 ⇔ $D=0$`,a);
+one(564,r`x^2+y^2=10`,r`x+y=k`,r`y=k-x`,r`2x^2-2kx+k^2-10=0`,r`\dfrac D4=k^2-2(k^2-10)=20-k^2=0`,r`k=\pm2\sqrt5,\quad(\text{곱})=-20`,r`② $-20$`);
+E(565,r`$x,\ y$ 가 $t$ 의 이차방정식의 두 **실근**`,r`$x+y=3$
+$xy+x+y=3-k$
+실근을 가짐
+구하는 것: $k$ 의 최솟값`,r`① $xy$ 구하기 ② 이차방정식 ③ $D\ge0$`,
+r`① $x+y=3$ 을 대입
+$$xy+3=3-k\ \Rightarrow\ xy=-k$$
+② 
+$$t^2-3t-k=0$$
+③ 실근
+$$D=9+4k\ge0$$
+$$\therefore\ (\text{최솟값})=-\dfrac94$$`,r`실수 $x,y$ ⇔ $t$ 의 방정식이 실근`,r`$-\dfrac94$`);
+E(566,r`$x,\ y$ 를 두 근으로 하는 이차방정식의 $D\ge0$`,r`$x+y=2a-1$
+$xy=a^2+a-4$
+실근을 가짐
+구하는 것: 자연수 $a$ 의 합`,r`① 이차방정식 ② $D\ge0$ ③ 자연수`,
+r`① 
+$$t^2-(2a-1)t+a^2+a-4=0$$
+② 
+$$D=(2a-1)^2-4(a^2+a-4)\ge0$$
+$$-8a+17\ge0$$
+$$a\le\dfrac{17}8$$
+③ 자연수 $a=1,\ 2$
+$$\therefore\ 1+2=3$$`,r`실근 ⇔ $D\ge0$`,r`① $3$`);
+one(567,r`x^2+y^2=5`,r`2x+y=k`,r`y=k-2x`,r`5x^2-4kx+k^2-5=0`,r`\dfrac D4=4k^2-5(k^2-5)=25-k^2=0`,r`k=\pm5,\quad(\text{곱})=-25`,r`⑤ $-25$`);
+// 화면 다듬기: x=a, y=b 는 한 줄에, 번호만 있는 줄에는 단계 이름 붙이기
+for(const n in Q){const q=Q[n];
+for(const f of ['s','k','a'])q[f]=q[f].replace(/\$(x=[^$,]*),\\ (y=[^$,]*)\$/g,(m,a,b)=>"$"+a+"$ 이고 $"+b+"$");
+q.s=q.s.replace(/^([①②③④]) *$/gm,(m,c)=>{const g=q.d.match(new RegExp(c+"\\s*([^①②③④]+)"));return g?c+" "+g[1].trim():c});
+q.s=q.s.replace(/^([①②③④]) +(?=\$\$)/gm,(m,c)=>{const g=q.d.match(new RegExp(c+"\\s*([^①②③④]+)"));return (g?c+" "+g[1].trim():c)+"\n"});}
+const FORM="https://docs.google.com/forms/d/e/1FAIpQLSe_-ZDQCsJPoygNVbzCdIXwV59EbY57s-dg1EzUOxn-xlVN3g/formResponse";
+const CODES={"5c84e6614d5f1cbda88a1c94edcf70744ae2d23208424f37587e0ea7ef9c16df":"목토K","ccbc0e6939c3f7ceadecf96df91e7cf0012f16bddc70c275f2ac9450dc2be092":"목토K","67014e721b5a8b757bc30db48d6312a1684f84bd7f4bc83bd70c4535b6c85831":"목토K","dd293cddc54bf4d87953d3567d662acd7efb3e9cf4983fdd4b151441aface2bb":"목토K","f8fd6cd14fd72a6ee4abe69d4378afbe081296ddadae8b9a379e41ec8a4bd4da":"목토K","63fc9a82e1a5909252cc99599e28750542240e640652fd78bbd68e51a06de61b":"목토K","00919f1e093075e92520fb5b4f6fba7f14c93d4099bed292e7890c67981c7741":"목토K","b31f8bf26ff65adea35face15931fcd84c826aa1ac3b2cd6cbb8b05dd0d21245":"목토K","629f4e65c0512be7df911974a9c93bff93bba2cba3ab5c5ebb81d480950040c4":"목토K","6e7bdfcea5861d367a52a0fb9384b313f07f7f6caeea1d5a9dd9cb7020f2954e":"선생님"};
+let T0=0,me=null,quiet=false;
+function log(a,q){if(!me||quiet)return;const p=new URLSearchParams({"entry.994953491":me.c,"entry.783102880":me.n,"entry.316395085":a,"entry.314694437":String(q),"entry.369751908":me.p});
+try{fetch(FORM,{method:"POST",mode:"no-cors",body:p}).catch(()=>post2(p))}catch(e){post2(p)}}
+function post2(p){const f=document.createElement("form");f.method="POST";f.action=FORM;f.target="hf";p.forEach((v,k)=>{const i=document.createElement("input");i.type="hidden";i.name=k;i.value=v;f.append(i)});document.body.append(f);f.submit();f.remove()}
+function fb(n){const d=document.createElement("div");d.className="s";d.style.setProperty("--k","#7a6bd0");d.innerHTML="<b>🙋‍♀️ 어땠어요?</b><div class='fb'><button data-v='이해'>😊 이해했어요</button><button data-v='어려움'>🤔 아직 어려워요</button></div>";d.querySelectorAll("button").forEach(b=>b.onclick=()=>{log(b.dataset.v,n);d.innerHTML="<b>🙋‍♀️ 어땠어요?</b><br>"+(b.dataset.v=="이해"?"좋아요! 😊":"괜찮아요, 수업 때 같이 봐요! 🤔")+" 기록했어요."});$("out").append(d)}
+function gate(){const g=$("gate");$("app").hidden=true;g.hidden=false;
+g.innerHTML='<h2>누구예요? 👋</h2><p>선생님께 받은 접속코드 6자리를 입력해 주세요.<br>사용 기록 확인용이고 선생님만 봐요.</p><input id="gp" maxlength="6" placeholder="접속코드" autocomplete="off" autocapitalize="characters"><p id="ge" hidden>코드가 맞지 않아요. 다시 확인해 주세요.</p><button id="go" disabled>시작하기</button>';
+$("gp").oninput=e=>{e.target.value=e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,"");$("go").disabled=e.target.value.length!=6;$("ge").hidden=true};
+$("gp").onkeydown=e=>{if(e.key=="Enter")$("go").click()};
+$("go").onclick=async()=>{const k=$("gp").value,b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(k)),c=CODES[[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")];if(!c){$("ge").hidden=false;return}me={c,n:c=="선생님"?"김이슬":k,p:""};try{localStorage.setItem("iseul_code_k",JSON.stringify(me))}catch(e){}start()}}
+function start(){$("gate").hidden=true;$("app").hidden=false;const w=$("who");w.textContent="";const s=document.createElement("span");s.textContent="👤 "+me.c+" "+me.n+" · ";const a=document.createElement("a");a.textContent="바꾸기";a.onclick=()=>{me=null;try{localStorage.removeItem("iseul_code_k")}catch(e){}gate()};w.append(s,a);log("접속","-")}
+function graph(g){
+let ys=[0],xs=g.x;const f=g.c.map(c=>{const p=[];for(let i=0;i<=60;i++){const x=c[1]+(c[2]-c[1])*i/60;p.push([x,c[0](x)]);ys.push(c[0](x))}return p});
+if(g.dash)for(let i=0;i<=80;i++)ys.push(g.dash(xs[0]+(xs[1]-xs[0])*i/80));let lo=Math.min(...ys),hi=Math.max(...ys),m=(hi-lo)*.26;lo-=m;hi+=m;
+const X=x=>20+(x-xs[0])/(xs[1]-xs[0])*320,Y=y=>230-(y-lo)/(hi-lo)*220;
+const path=(p,st)=>`<path d="M${p.map(q=>X(q[0])+" "+Y(q[1])).join("L")}" fill="none" ${st}/>`;
+let L="",o=`<svg viewBox="0 0 360 250" role="img" aria-label="그래프"><path d="M358 ${Y(0)}l-11 -5v10zM${X(0)} 1l-5 11h10z" fill="var(--sub)"/><path d="M10 ${Y(0)}H350M${X(0)} 6V240" stroke="var(--sub)" fill="none"/>`;
+const ax=(x,y,t)=>L+=`<span class="ax" style="left:${x/3.6}%;top:${y/2.5}%">${katex.renderToString(t)}</span>`;ax(352,Y(0)-11,g.h);ax(X(0)+13,9,g.v);ax(X(0)+(g.or?10:-9),Y(0)+10,"\\mathrm{O}");if(g.dash){const p=[];for(let i=0;i<=80;i++){const x=xs[0]+(xs[1]-xs[0])*i/80,y=g.dash(x);p.push([x,y])}o+=path(p,'stroke="var(--sub)" stroke-dasharray="3 4"')}
+f.forEach((p,i)=>o+=path(p,`stroke="${["var(--main)","#2f6fd6","#a23fb5","#d0342c"][(g.col?g.col[i]:i)%4]}" stroke-width="3"`));if(g.k){o+=`<path d="M20 ${Y(g.k[0])}H340" stroke="#d9772b" stroke-width="2"/>`;ax(326,Y(g.k[0])-11,g.k[1])}
+for(const [x,t,y] of (g.xl||[])){const a=X(x),z=Y(0),up=y<0;o+=`<path d="M${a} ${z}V${Y(y)}" stroke="var(--sub)" stroke-dasharray="4 3"/><path d="M${a} ${z-4}v8" stroke="var(--ink)"/>`;L+=`<span class="lb" style="left:${a/3.6}%;top:${z/2.5}%;transform:translate(-50%,${up?"calc(-100% - 6px)":"6px"})">${katex.renderToString(t)}</span>`}
+g.pt.forEach(([x,y,t,open],i)=>{const a=X(x),b=Y(y),end=a>270?"end":a<90?"start":"middle";o+=`<path d="M${a} ${Y(0)}V${b}" stroke="var(--sub)" stroke-dasharray="4 3"/><circle cx="${a}" cy="${b}" r="4" stroke="var(--main)" stroke-width="2" fill="${open?"var(--card)":"var(--main)"}"/>`;if(t)L+=`<span class="lb" style="left:${a/3.6}%;top:${b/2.5}%;transform:translate(${x===0?"calc(-100% - 8px),-50%":(a>270?"-90%":a<90?"-10%":"-50%")+","+(y<=0?"8px":"calc(-100% - 6px)")})">${katex.renderToString(t,{throwOnError:false})}</span>`});
+return `<div class="gw">${o}</svg>${L}</div>`}
+function fig(g){const P=Object.values(g.pts),xs=P.map(p=>p[0]),ys=P.map(p=>p[1]),x0=Math.min(...xs),y1=Math.max(...ys),u=Math.min((325-(g.pad||35))/(Math.max(...xs)-x0),200/(y1-Math.min(...ys))),H=(y1-Math.min(...ys))*u+90;
+const M={};for(const k in g.pts)M[k]=[(g.pad||35)+(g.pts[k][0]-x0)*u,40+(y1-g.pts[k][1])*u];
+const cx=P.length&&Object.values(M).reduce((a,p)=>a+p[0],0)/P.length,cy=Object.values(M).reduce((a,p)=>a+p[1],0)/P.length;
+const un=(a,b)=>{const d=Math.hypot(b[0]-a[0],b[1]-a[1])||1;return[(b[0]-a[0])/d,(b[1]-a[1])/d]};
+let L="",o=`<svg viewBox="0 0 360 ${H}" role="img" aria-label="도형">`;
+if(g.fill)o+=`<polygon points="${[...g.fill].map(k=>M[k])}" fill="#e8a33d" opacity=".22"/>`;
+for(const [k,r] of (g.circ||[]))o+=`<circle cx="${M[k][0]}" cy="${M[k][1]}" r="${r*u}" fill="none" stroke="var(--ink)" stroke-width="1.8"/>`;
+for(const [k,r] of (g.arc||[]))o+=`<path d="M${M[k][0]-r*u} ${M[k][1]}A${r*u} ${r*u} 0 0 1 ${M[k][0]+r*u} ${M[k][1]}" fill="none" stroke="var(--ink)" stroke-width="1.8"/>`;
+for(const [a,b] of g.lines)o+=`<path d="M${M[a]}L${M[b]}" stroke="var(--ink)" stroke-width="1.8" fill="none"/>`;
+for(const [a,v,b] of (g.right||[])){const V=M[v],p=un(V,M[a]),q=un(V,M[b]);o+=`<path d="M${V[0]+p[0]*10} ${V[1]+p[1]*10}l${q[0]*10} ${q[1]*10}l${-p[0]*10} ${-p[1]*10}" fill="none" stroke="var(--ink)"/>`}
+for(const [a,b,t] of (g.len||[])){const A=M[a],B=M[b],d=un(A,B),m=[(A[0]+B[0])/2,(A[1]+B[1])/2];let n=[-d[1],d[0]];if(n[0]*(m[0]-cx)+n[1]*(m[1]-cy)<0||(a+b)=="CH")n=[-n[0],-n[1]];if((a+b)=="CH")n=[1,0];
+o+=`<path d="M${A}Q${m[0]+n[0]*32} ${m[1]+n[1]*32} ${B}" fill="none" stroke="var(--main)" stroke-dasharray="4 3"/>`;
+L+=`<span class="lb" style="left:${(m[0]+n[0]*25)/3.6}%;top:${(m[1]+n[1]*25)/H*100}%;transform:translate(-50%,-50%)">${katex.renderToString(t,{throwOnError:false})}</span>`}
+for(const k in M){if((g.hid||[]).includes(k))continue;const d=un([cx,cy],M[k]);o+=`<circle cx="${M[k][0]}" cy="${M[k][1]}" r="2.5"/><text x="${M[k][0]+d[0]*13}" y="${M[k][1]+d[1]*13+5}" text-anchor="middle">${k}</text>`}
+return `<div class="gw">${o}</svg>${L}</div>`}
+const $=id=>document.getElementById(id);
+/* 화면보다 긴 수식은 =, ⇒ 앞에서 줄바꿈 (그래도 길면 +,- 앞, 마지막엔 글자 축소) */
+function cut(x,re){const o=[];let dp=0,last=0;const tk=/\\[a-zA-Z]+|\\[\s\S]|[\s\S]/g;let m;while((m=tk.exec(x))){const t=m[0];
+if(["{","(","[","\\{","\\left","\\begin"].includes(t))dp++;else if(["}",")","]","\\}","\\right","\\end"].includes(t))dp--;
+else if(!dp&&re.test(t)&&x.slice(last,m.index).replace(/\\[ ,;!]|\\q?quad|\s/g,"")){o.push(x.slice(last,m.index));last=m.index}}o.push(x.slice(last));return o}
+const REL=/^(=|<|>|\\(Rightarrow|Leftrightarrow|le|ge|ne|neq|leq|geq|approx))$/,ADD=/^[+-]$/;
+function fit(d){const W=d.clientWidth-22;if(W<=0||!window.katex)return;
+d.querySelectorAll(".katex").forEach(k=>{if(k.closest(".lb,.ax,.fit"))return;const h=k.querySelector(".katex-html"),a=k.querySelector("annotation");if(!h||!a)return;
+const wide=e=>[...e.querySelectorAll(".base")].reduce((t,b)=>t+b.getBoundingClientRect().width,0);if(wide(h)<=W)return;
+const disp=!!k.closest(".katex-display"),box=document.createElement("span");box.className="fit"+(disp?" mid":"");const old=disp?k.closest(".katex-display"):k;old.after(box);
+const draw=(e,x)=>katex.render((disp?"\\displaystyle ":"")+(/^\s*([=<>+-]|\\(Rightarrow|Leftrightarrow|le|ge|ne))/.test(x)?"{}":"")+x,e,{throwOnError:false});
+const line=()=>{const e=document.createElement("span");e.className="ln";box.append(e);return e};
+const w=x=>{const e=line();draw(e,x);const v=wide(e);e.remove();return v};
+let parts=cut(a.textContent,REL).flatMap((p,i)=>w(p)>W-(i?0:40)?cut(p,ADD):[p]),cur="",rows=[];
+parts.forEach(p=>{if(cur&&w(cur+p)>W-(rows.length?0:40)){rows.push(cur);cur=p}else cur+=p});rows.push(cur);
+rows.forEach((x,i)=>{if(i)box.append(document.createElement("br"));const e=line();draw(e,x);const v=wide(e);if(v>W)e.style.fontSize=(W/v*.98)+"em"});old.remove()})}
+/* 화살표가 줄 끝에 혼자 남지 않게 뒤의 짧은 수식과 묶기 */
+function glue(d){const W=d.clientWidth;d.querySelectorAll(".katex").forEach(k=>{const m=k.previousSibling?k:k.parentElement,t=m.previousSibling;if(!t||t.nodeType!==3||!/→\u00a0$/.test(t.data)||k.getBoundingClientRect().width>W-60)return;
+const w=document.createElement("span");w.style.whiteSpace="nowrap";t.data=t.data.slice(0,-2);w.append("→\u00a0");m.before(w);w.append(m)})}
+/* 콤마 뒤 줄바꿈 (좌표·괄호 안 콤마는 그대로) */
+function parts(m){if(/\\begin/.test(m))return[m];const o=[];let d=0,last=0;const tk=/\\left|\\right|,(?:\\qquad|\\quad|\\[ ;,]| )+|\\\{|\\\}|\\[a-zA-Z]+|\\[\s\S]|[\s\S]/g;let x;while((x=tk.exec(m))){const t=x[0];
+if(t==="{"||t==="("||t==="["||t==="\\{"||t==="\\left")d++;else if(t==="}"||t===")"||t==="]"||t==="\\}"||t==="\\right")d--;else if(t[0]===","&&t.length>1&&d<=0){o.push(m.slice(last,x.index));last=x.index+t.length}}
+o.push(m.slice(last));return o.every(v=>/[=<>]|\\(le|ge|ne|neq|leq|geq)(?![a-z])/.test(v))?o:[m]}
+function br(text){return text.split(/(\$\$[^$]*\$\$|\$[^$]*\$)/).map((t,i)=>{if(!(i%2))return t.replace(/,[ \t]+(?![ㄱ-ㅎ](?!\.))/g,"\n").replace(/,$/,"\n");const q=t.startsWith("$$")?"$$":"$";return parts(t.slice(q.length,-q.length)).map(v=>q+v+q).join("\n")}).join("")}
+/* '이므로·이면' 문장이 한 줄에 안 들어가면 결론을 다음 줄로 */
+function so(d){const W=d.clientWidth-20,stop=n=>!n||n.nodeName==="BR"||(n.nodeType===1&&(n.matches(".katex-display,.gw,svg,div,.mid")));
+for(const t of [...d.childNodes]){if(t.nodeType!==3)continue;const m=/(므로|이면|하면) +/.exec(t.data);if(!m)continue;
+let a=t,b=t;while(!stop(a.previousSibling))a=a.previousSibling;while(!stop(b.nextSibling))b=b.nextSibling;
+const seg=[];for(let n=a;;n=n.nextSibling){seg.push(n);if(n===b)break}
+const w=document.createElement("span");w.style.whiteSpace="nowrap";a.before(w);w.append(...seg);const over=w.getBoundingClientRect().width>W;w.replaceWith(...seg);
+if(over){const rest=t.splitText(m.index+m[0].length);t.data=t.data.trimEnd();rest.before(document.createElement("br"))}}}
+/* 조립제법 표: 가로줄은 세로줄 오른쪽에만, 나머지는 ㄴ자로 */
+function syn(src){let line=false,len=0;const rows=src.split("\\\\").map(r=>{const under=/\\hline/.test(r),c=r.replace(/\\hline/g,"").split("&").map(v=>v.trim());return{c,under}});
+const n=Math.max(...rows.map(r=>r.c.length));let h="";
+rows.forEach((r,i)=>{const res=r.under,next=rows[i+1]&&rows[i+1].under,c=r.c.slice();while(c.length<n)c.push("");
+let last=0;c.forEach((v,j)=>{if(v)last=j});let rem=0;
+if(res){if(last<len){last++;c[last]="0"}rem=last;len=last-1}else if(!i)len=last;
+h+="<tr>"+c.map((v,j)=>{const k=[];if(!j&&i<rows.length-1)k.push("dv");if(next&&j&&j<=len)k.push("ul");if(rem&&j===rem)k.push("rm");return'<td class="'+k.join(" ")+'">'+(v?"$"+v.replace(/</g,"&lt;")+"$":"")+"</td>"}).join("")+"</tr>"});
+return'<div class="syn"><table>'+h+"</table></div>"}
+/* 수직선: 부등식마다 높이를 다르게, 공통부분은 음영. "변수|구간,..;..|눈금" (괄호=열림, 대괄호=닫힘, 값:표기) */
+function nline(spec){const[v,body,extra=""]=spec.split("|"),pos={},lab={};
+const end=t=>{t=t.trim();const i=t.indexOf(":"),n=i<0?t:t.slice(0,i);if(/inf$/.test(n))return n[0]==="-"?-Infinity:Infinity;lab[n]=i<0?n:t.slice(i+1);return pos[n]=+n};
+const sets=body.split(";").map(x=>x.split("U").map(iv=>{iv=iv.trim();const[a,b]=iv.slice(1,-1).split("~");return{a:end(a),b:end(b),ca:iv[0]==="[",cb:iv.slice(-1)==="]"}}));
+if(extra)extra.split(";").forEach(end);
+const vals=[...new Set(Object.values(pos))].sort((a,b)=>a-b),m=vals.length,X=x=>x===-Infinity?6:x===Infinity?322:m<2?170:44+vals.indexOf(x)*(244/(m-1));
+const H=i=>30+i*20,top=H(sets.length-1)+10,Y=top,C=["#2f6fd6","#e07b1a","#8a3fb5"];
+const inSet=(S,x)=>S.some(r=>(x>r.a||(x===r.a&&r.ca))&&(x<r.b||(x===r.b&&r.cb))),all=x=>sets.every(S=>inSet(S,x));
+const pts=[-Infinity,...vals,Infinity];let o="";
+for(let i=0;i<pts.length-1;i++){const a=pts[i],b=pts[i+1],mid=a===-Infinity?b-1:b===Infinity?a+1:(a+b)/2;if(all(mid))o+=`<rect x="${X(a)}" y="${Y-H(0)}" width="${X(b)-X(a)}" height="${H(0)}" fill="#d0342c" fill-opacity=".22"/>`}
+o+=`<path d="M2 ${Y}H334" stroke="#888" stroke-width="1.2" fill="none"/><path d="M340 ${Y}l-8 -3.5v7z" fill="#888"/>`;
+let dots="";sets.forEach((S,i)=>S.forEach(r=>{const h=Y-H(i),x1=X(r.a),x2=X(r.b);let d=r.a===-Infinity?`M${x1} ${h}`:`M${x1} ${Y}V${h}`;d+=`H${x2}`;if(r.b!==Infinity)d+=`V${Y}`;o+=`<path d="${d}" stroke="${C[i%3]}" stroke-width="2" fill="none"/>`;
+[[r.a,r.ca],[r.b,r.cb]].forEach(([x,c])=>{if(isFinite(x))dots+=`<circle cx="${X(x)}" cy="${Y}" r="3.6" fill="${c?C[i%3]:"var(--card)"}" stroke="${C[i%3]}" stroke-width="1.6"/>`})}));
+const H2=Y+40,L=(x,y,t)=>`<div class="lb" style="left:${x/3.4}%;top:${y/H2*100}%;transform:translate(-50%,-50%);background:none">$${t}$</div>`;
+vals.forEach((x,i)=>{const l=i?(vals[i-1]+x)/2:x-1,r=i<m-1?(vals[i+1]+x)/2:x+1;if(all(x)&&!all(l)&&!all(r))dots+=`<circle cx="${X(x)}" cy="${Y}" r="6.5" fill="none" stroke="#d0342c" stroke-width="2.5"/>`});
+let l="";for(const n in pos)l+=L(X(pos[n]),Y+(lab[n].includes("frac")?23:15),lab[n]);l+=L(334,Y+13,v);
+return`<div class="gw nl"><svg viewBox="0 0 340 ${H2}" width="100%">${o}${dots}</svg>${l}</div>`}
+function box(title,color,text,g,F){const T=[];text=text.replace(/@N«([^»]*)»/g,(m,b)=>"@T"+(T.push(nline(b))-1)+"@");text=text.replace(/\$\$\\begin\{array\}\{r\|r+\}([\s\S]*?)\\end\{array\}\$\$/g,(m,b)=>"@T"+(T.push(syn(b))-1)+"@").replace(/\n*(@T\d+@)\n*/g,"$1");const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
+let gi=0;d.innerHTML="<b>"+title+"</b><br>"+text.replace(/</g,"&lt;").split("$").map((t,i)=>i%2?t:t.replace(/\*\*(.+?)\*\*/g,'<span class="em">$1</span>').replace(/(?<![①②③④⑤ \t])[ \t]+(\(\d\))[ \t]+/g,"\n$1 ").replace(/[ \t]*→[ \t]*/g," →\u00a0")).join("$").split("@G").map(t=>t.trim().replace(/\n*(\$\$[^$]*\$\$)\n*/g,"$1").replace(/\n/g,"<br>")).join("@G").replace(/@G/g,()=>g?graph([].concat(g)[gi++]):"").replace("@F",F?fig(F):"");
+d.innerHTML=d.innerHTML.replace(/@T(\d+)@/g,(m,i)=>T[i]);$("out").append(d);if(window.renderMathInElement)renderMathInElement(d,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});glue(d);fit(d);so(d);document.fonts&&document.fonts.ready.then(()=>{fit(d);so(d)})}
+// 영상 풀이: 번호:[시작초,끝초,유튜브ID] (K반 전용)
+const V={};
+function video(n,box,label){const v=V[n];if(!v)return;const id=v[2];const d=document.createElement("div");d.className="s vd";d.style.setProperty("--k","#d0342c");d.innerHTML="<b>🎬 "+(label||"영상 풀이")+"</b><button>▶ 영상 보기</button><a target='_blank' rel='noopener' href='https://youtu.be/"+id+"?t="+v[0]+"'>영상이 안 나오면 유튜브에서 보기</a>";const b=d.querySelector("button");b.onclick=()=>{log("영상_"+Math.round((Date.now()-T0)/1000)+"초",n);const f=document.createElement("iframe");f.src="https://www.youtube.com/embed/"+id+"?autoplay=1&playsinline=1&rel=0&start="+v[0]+(v[1]?"&end="+v[1]:"");f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.title=(label||n+"번 영상 풀이");b.replaceWith(f)};(box||$("out")).append(d);return d}
+let cur=null;
+function place(n){const nav=$("nav"),out=$("out"),bs=[...nav.children].filter(x=>x!==out),cols=getComputedStyle(nav).gridTemplateColumns.split(" ").length,i=bs.findIndex(b=>b.textContent==n),e=Math.min(bs.length-1,Math.floor(i/cols)*cols+cols-1);bs[e].after(out);return bs[i]}
+function show(n){const q=Q[n];cur=n;$("out").classList.toggle("hw",true);for(const b of $("nav").children)b.setAttribute("aria-pressed",b.textContent==n);const pb=place(n);setTimeout(()=>{try{pb.scrollIntoView({block:"start",behavior:"smooth"})}catch(e){}},50);
+$("out").textContent="";T0=Date.now();log("문제열기",n);
+let vd;const up=()=>{if(vd)while(vd.nextSibling)$("out").insertBefore(vd.nextSibling,vd)};
+const nx=(label,fn)=>{const b=document.createElement("button");b.id="full";b.textContent=label;b.onclick=()=>{b.remove();fn()};$("out").append(b)};
+nx("❓ 힌트 보기",()=>{log("힌트_"+Math.round((Date.now()-T0)/1000)+"초",n);box("❓ 힌트","#c99520",q.h);
+nx("👉 이렇게 풀자 보기",()=>{log("이렇게풀자_"+Math.round((Date.now()-T0)/1000)+"초",n);box("📖 문제 읽기","#6b7f99",q.p.split("$").map((t,i)=>i%2?t:t.replace(/,[ \t]*/g,"\n")).join("$"));box("👉 이렇게 풀자","#3b82c4",q.d.replace(/\s*(\(\d\))\s*(?=①)/g,"\n$1\n").replace(/\s*([①②③])/g,"\n$1").trim());
+nx("📖 전체 해설 보기",()=>{log("전체풀이_"+Math.round((Date.now()-T0)/1000)+"초",n);box("✏️ 이슬샘 풀이","#3f9a63",br(q.s),q.g,q.f);q.c&&box("⚠️ 여기 조심!","#d9772b",br(q.c));box("💡 핵심 <span class=\"pt\">POINT</span>","#c99520",br(q.k));box("✅ 정답","#cc5a52",q.a);fb(n)});up()});up()});vd=video(n)}
+for(const n in Q){const b=document.createElement("button");b.textContent=n;if(V[n]){b.className="v";b.title="영상 풀이 있음"}b.onclick=()=>{if(cur==n){cur=null;$("out").textContent="";b.setAttribute("aria-pressed",false)}else show(n)};$("nav").insertBefore(b,$("out"))}
+document.fonts.load("19px Nalgae","가").finally(()=>{try{me=JSON.parse(localStorage.getItem("iseul_code_k")||"null")}catch(e){me=null}me&&me.n&&Object.values(CODES).includes(me.c)?start():gate()});
+</script></body></html>
